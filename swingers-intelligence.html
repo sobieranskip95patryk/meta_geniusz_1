@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SWINGERS INTELLIGENCE™ | Globalny radar</title>
+<meta name="description" content="Niezależna przestrzeń badawcza rynku swingerskiego 18+: publiczne źródła, kategorie rynku, monitoring i zasady. Bez prywatnych profili. Wersja demonstracyjna 001.">
+<style>
+:root{--bg:#07152f;--bg2:#0a1e42;--card:rgba(16,36,74,.72);--line:rgba(255,212,71,.22);
+--yellow:#ffd447;--text:#f2f5fb;--muted:#a9bad6;--radius:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(180deg,var(--bg2),var(--bg));color:var(--text);
+font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;overflow-x:hidden}
+a{color:var(--yellow);text-decoration:none}
+a:hover{text-decoration:underline}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;
+padding:1.1rem 1.25rem;max-width:1140px;margin:0 auto}
+.logo{font-weight:800;letter-spacing:.12em;color:var(--yellow)}
+.back{border:1px solid rgba(255,212,71,.55);border-radius:999px;padding:.55rem 1.1rem;font-weight:650}
+.back:hover{background:rgba(255,212,71,.1);text-decoration:none}
+.hero{max-width:1140px;margin:0 auto;padding:4rem 1.25rem 3.5rem;text-align:left}
+.kicker{color:var(--yellow);letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;margin-bottom:1rem}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.1;font-weight:850;letter-spacing:-.02em}
+h1 .yellow{color:var(--yellow)}
+.lead{color:var(--muted);font-size:clamp(1.05rem,2.5vw,1.3rem);max-width:46rem;margin:1.5rem 0}
+.badge{display:inline-block;border:1px solid rgba(255,212,71,.6);color:var(--yellow);border-radius:999px;
+padding:.35rem .95rem;font-size:.85rem;font-weight:700;letter-spacing:.05em}
+.section{max-width:1140px;margin:0 auto;padding:3rem 1.25rem}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:.8rem}
+h2::after{content:"";display:block;width:72px;height:3px;margin-top:.7rem;border-radius:3px;background:var(--yellow)}
+.section-lead{color:var(--muted);max-width:47rem;margin-bottom:2rem}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
+.filter-btn{background:var(--card);color:var(--muted);border:1px solid var(--line);border-radius:999px;
+padding:.6rem 1.1rem;font:inherit;font-size:.93rem;font-weight:650;cursor:pointer;transition:all .25s ease}
+.filter-btn:hover{color:var(--text);border-color:rgba(255,212,71,.6)}
+.filter-btn.active{color:#171106;background:var(--yellow);border-color:transparent}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:1.1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+transition:transform .3s ease,border-color .3s ease}
+.card:hover{transform:translateY(-5px);border-color:rgba(255,212,71,.55)}
+.card-icon{font-size:1.9rem;margin-bottom:.8rem}
+.card h3{font-size:1.2rem;margin-bottom:.6rem}
+.card p{color:var(--muted);font-size:.97rem}
+.card-status{margin-top:1.1rem;color:var(--yellow);font-size:.88rem;font-weight:650}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.rule{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem}
+.rule strong{display:block;color:var(--yellow);margin-bottom:.45rem}
+.rule span{color:var(--muted);font-size:.97rem}
+.hidden-card{display:none!important}
+footer{border-top:1px solid var(--line);padding:2.2rem 1.25rem;text-align:center;color:var(--muted)}
+.footer-note{font-size:.88rem;margin-top:.45rem}
+@media (max-width:560px){.hero{padding:2.6rem 1.1rem 3rem}.section{padding:2.6rem 1.1rem}.nav{justify-content:center;text-align:center}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <span class="logo">SWINGERS INTELLIGENCE™</span>
+    <a class="back" href="index.html">← Wróć do META-GENIUSZ™</a>
+  </nav>
+  <div class="hero">
+    <p class="kicker">Globalny radar · rynek 18+ · tylko publiczne źródła</p>
+    <h1>Świat, który<br><span class="yellow">warto obserwować.</span></h1>
+    <p class="lead">Niezależna przestrzeń badawcza rynku swingerskiego: kluby, wydarzenia,
+    platformy, turystyka i media — obserwowane z publicznych źródeł, bez prywatnych profili
+    i bez zaglądania komukolwiek do życia. Radar rynku, nie katalog osób.</p>
+    <span class="badge">18+ · wersja demonstracyjna 001</span>
+  </div>
+</header>
+
+<main>
+
+<section class="section" id="kategorie">
+  <h2>Kategorie rynku</h2>
+  <p class="section-lead">Wybierz kategorię, aby zobaczyć, co obserwuje radar. Każda karta mówi,
+  co jest monitorowane i z jakich publicznych źródeł.</p>
+  <div class="filters" role="tablist" aria-label="Kategorie rynku">
+    <button class="filter-btn active" data-cat="all">Wszystkie</button>
+    <button class="filter-btn" data-cat="kluby">Kluby i wydarzenia</button>
+    <button class="filter-btn" data-cat="platformy">Platformy</button>
+    <button class="filter-btn" data-cat="turystyka">Turystyka</button>
+    <button class="filter-btn" data-cat="media">Media i edukacja</button>
+    <button class="filter-btn" data-cat="bezpieczenstwo">Bezpieczeństwo</button>
+    <button class="filter-btn" data-cat="rynek">Rynek i biznes</button>
+  </div>
+  <div class="cards">
+    <article class="card" data-cat="kluby"><div class="card-icon">🎭</div><h3>Kluby i wydarzenia</h3>
+      <p>Publicznie ogłaszane kluby, imprezy i festiwale w Polsce i Europie: lokalizacje, formaty, sezony.</p>
+      <p class="card-status">Źródła: publiczne strony klubów i wydarzeń</p></article>
+    <article class="card" data-cat="platformy"><div class="card-icon">🌐</div><h3>Platformy i społeczności</h3>
+      <p>Serwisy społecznościowe rynku: funkcje, zasady weryfikacji, modele abonamentowe — bez profili użytkowników.</p>
+      <p class="card-status">Źródła: publiczne opisy platform</p></article>
+    <article class="card" data-cat="turystyka"><div class="card-icon">✈️</div><h3>Turystyka i resorty</h3>
+      <p>Resorty, rejsy i wyjazdy tematyczne ogłaszane publicznie: kierunki, terminy, segmenty cenowe.</p>
+      <p class="card-status">Źródła: publiczne oferty organizatorów</p></article>
+    <article class="card" data-cat="media"><div class="card-icon">🎙️</div><h3>Media i edukacja</h3>
+      <p>Podcasty, artykuły i badania o stylu życia, relacjach i komunikacji par. Wiedza zamiast sensacji.</p>
+      <p class="card-status">Źródła: publikacje i badania</p></article>
+    <article class="card" data-cat="bezpieczenstwo"><div class="card-icon">🛡️</div><h3>Bezpieczeństwo i zdrowie</h3>
+      <p>Zasady zgody, prywatności i zdrowia seksualnego z wiarygodnych źródeł medycznych i edukacyjnych.</p>
+      <p class="card-status">Źródła: instytucje zdrowia i edukacji</p></article>
+    <article class="card" data-cat="rynek"><div class="card-icon">📈</div><h3>Rynek i biznes</h3>
+      <p>Skala i kierunki rozwoju rynku: nowe formaty, konsolidacje, regulacje w krajach Europy.</p>
+      <p class="card-status">Źródła: raporty i doniesienia prasowe</p></article>
+  </div>
+</section>
+
+<section class="section" id="monitoring">
+  <h2>Monitoring</h2>
+  <p class="section-lead">Radar działa według reguł ekosystemu META-GENIUSZ™: fakty oddzielone
+  od hipotez, źródła i daty przy każdej obserwacji, raport tylko o istotnych zmianach.</p>
+  <div class="rules">
+    <div class="rule"><strong>Obserwuj</strong><span>Publiczne ogłoszenia, strony organizatorów, media i badania.</span></div>
+    <div class="rule"><strong>Klasyfikuj</strong><span>Każda obserwacja trafia do kategorii rynku ze statusem fakt / hipoteza / niezweryfikowane.</span></div>
+    <div class="rule"><strong>Raportuj zmiany</strong><span>Nowe formaty, zamknięcia, regulacje i trendy — bez szumu i bez plotek.</span></div>
+  </div>
+</section>
+
+<section class="section" id="zasady">
+  <h2>Zasady</h2>
+  <p class="section-lead">Granice tej przestrzeni są jasne i niepodlegające negocjacji.</p>
+  <div class="rules">
+    <div class="rule"><strong>Tylko dorośli</strong><span>Rynek 18+; treści wyłącznie informacyjne, bez materiałów erotycznych.</span></div>
+    <div class="rule"><strong>Bez prywatnych profili</strong><span>Nie zbieramy danych o osobach, parach ani ich życiu prywatnym.</span></div>
+    <div class="rule"><strong>Publiczne źródła</strong><span>Wyłącznie informacje opublikowane przez organizatorów, media i instytucje.</span></div>
+    <div class="rule"><strong>Zgoda i szacunek</strong><span>Styl życia dorosłych ludzi opisujemy neutralnie, bez oceniania i bez sensacji.</span></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>SWINGERS INTELLIGENCE™ · część ekosystemu META-GENIUSZ™ · <span id="rok"></span> 🇵🇱</p>
+  <p class="footer-note">Wersja demonstracyjna 001. Strona informacyjna 18+, publiczne źródła, bez prywatnych profili.
+  <a href="index.html">Wróć do strony głównej META-GENIUSZ™</a></p>
+</footer>
+
+<script>
+document.getElementById("rok").textContent = new Date().getFullYear();
+document.querySelectorAll(".filter-btn").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filter-btn").forEach((b) => b.classList.toggle("active", b === btn));
+    const cat = btn.dataset.cat;
+    document.querySelectorAll(".card").forEach((card) => {
+      card.classList.toggle("hidden-card", cat !== "all" && card.dataset.cat !== cat);
+    });
+  });
+});
+</script>
+</body>
+</html>

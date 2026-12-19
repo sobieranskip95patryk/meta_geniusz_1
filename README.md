@@ -29,3 +29,5 @@ Adres: https://sobieranskip95patryk.github.io/meta_geniusz_1/
 - Wersja 4 (2026-12-19): Muse — mapa przestrzeni ekosystemu według
   MG-UNIFIED-ARCH-004: gałęzie 00–05, Fenrir warstwą przekrojową, 25 przestrzeni
   ze statusami, interaktywne filtrowanie gałęzi.
+- Wersja 5 (2026-12-19): Muse — podstrona SWINGERS INTELLIGENCE™ (globalny radar
+  rynku 18+, wersja demonstracyjna 001) i karta w mapie przestrzeni (gałąź 03).
