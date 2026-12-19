@@ -178,3 +178,25 @@ footer{border-top:1px solid var(--line);padding:2.2rem 1.25rem;text-align:center
 .space-flagship h4{color:#ffb3d9}
 .space-flagship .tag{color:#ff8ac2;border-color:rgba(224,79,154,.7)}
 @media (max-width:560px){.flagship-frame{padding:1.8rem 1.25rem}}
+
+/* publiczne okno hybrydy: hasło przewodnie, warstwy I–III, dowody */
+.przewodnie{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 2.2rem;max-width:52rem}
+.przewodnie span{border:1px solid rgba(227,192,120,.55);border-radius:999px;padding:.55rem 1.05rem;
+  font-size:.92rem;font-weight:700;letter-spacing:.03em;color:var(--gold);
+  background:rgba(227,192,120,.07)}
+.przewodnie span:nth-child(even){color:var(--turq);border-color:rgba(98,199,208,.55);
+  background:rgba(98,199,208,.07)}
+.layer-head{padding-top:4.5rem;padding-bottom:.5rem}
+.layer-no{color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:.82rem;
+  font-weight:800;margin-bottom:.6rem}
+.layer-head h2{font-size:clamp(2rem,5vw,3rem)}
+.hybrid-flow{margin-bottom:2rem}
+.hybrid-flow span:not(.arrow){border-radius:16px;padding:.8rem 1.1rem}
+.hybrid-flow strong{color:var(--gold)}
+.hybrid-rules{margin-bottom:.5rem}
+#dowody .card-status{line-height:1.55}
+@media (max-width:560px){
+  .przewodnie span{font-size:.85rem;padding:.5rem .85rem}
+  .hybrid-flow{flex-direction:column;align-items:stretch}
+  .hybrid-flow .arrow{transform:rotate(90deg);text-align:center}
+}

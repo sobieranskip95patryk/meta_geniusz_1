@@ -43,3 +43,8 @@ Adres: https://sobieranskip95patryk.github.io/meta_geniusz_1/
   strony: prestiżowa sekcja po hero, wyróżnienie w rejestrze
   dane/przestrzenie.json (pole wyroznienie), karta flagowa w mapie.
   Sama przestrzeń gazety w Muse nienaruszona.
+- Wersja 9 (2026-12-20): Muse — META-GENIUSZ™ jako PUBLICZNE OKNO HYBRYDY:
+  trzy warstwy w strukturze i nawigacji (I Tożsamość, II Hybryda, III Ekosystem),
+  hasło przewodnie intencja → wektor → działanie → dowód, sekcja dowodów działania
+  hybrydy (decyzje, wykonane zadania, rezultaty testów, rozwój 26 → 28 → 29
+  przestrzeni). Opowieść 7 rozdziałów, NeewSwek flagowa i mapa z rejestru zachowane.
