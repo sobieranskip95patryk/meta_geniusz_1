@@ -1,6 +1,6 @@
 {
   "system": "META-GENIUSZ™ SPACE MIRROR",
-  "wersja": "001",
+  "wersja": "002",
   "architektura": "MG-UNIFIED-ARCH-004",
   "aktualizacja": "2026-12-20",
   "zasada": "Odwzorowanie publiczne: mapa i opis, nie kopia prywatnego wnętrza przestrzeni.",
@@ -13,32 +13,44 @@
     {
       "id": "00",
       "nazwa": "Centrum Operacyjne",
-      "rodzic": null
+      "rodzic": null,
+      "opis": "Pulpit dowodzenia: decyzje, rejestr hierarchii i jeden wektor działania.",
+      "etykieta_filtra": "00 Centrum"
     },
     {
       "id": "01",
       "nazwa": "Generator Przychodu",
-      "rodzic": null
+      "rodzic": null,
+      "opis": "Pełny cykl: strategia, rynek, oferta, sprzedaż, realizacja, wyniki. Przychód liczy się dopiero z potwierdzonej płatności.",
+      "etykieta_filtra": "01 Generator Przychodu"
     },
     {
       "id": "02",
       "nazwa": "Laboratorium Technologii",
-      "rodzic": null
+      "rodzic": null,
+      "opis": "Tu idea zamienia się w mechanizmy: głos, misje, prototypy.",
+      "etykieta_filtra": "02 Laboratorium Technologii"
     },
     {
       "id": "03",
       "nazwa": "Rozwój i Inteligencja",
-      "rodzic": null
+      "rodzic": null,
+      "opis": "Obserwacja świata i uczenie się: fakty oddzielone od hipotez, źródła i daty.",
+      "etykieta_filtra": "03 Rozwój i Inteligencja"
     },
     {
       "id": "04",
       "nazwa": "Życie i Czytanie",
-      "rodzic": null
+      "rodzic": null,
+      "opis": "Codzienna dawka czytania i życie poza systemem — bo ekosystem służy człowiekowi, nie odwrotnie.",
+      "etykieta_filtra": "04 Życie i Czytanie"
     },
     {
       "id": "05",
       "nazwa": "Archiwum",
-      "rodzic": null
+      "rodzic": null,
+      "opis": "Nic nie ginie: zakończone eksperymenty zostają jako historia, z możliwością przywrócenia.",
+      "etykieta_filtra": "05 Archiwum"
     }
   ],
   "przestrzenie": [
@@ -49,7 +61,7 @@
       "galaz": "00",
       "rodzic": "00",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#d8b66a",
       "przeznaczenie": "Główny pulpit ekosystemu i rejestr hierarchii.",
@@ -59,7 +71,8 @@
         "pilot",
         "decyzje-i-potwierdzenia"
       ],
-      "podstrona": "przestrzenie/centrum-operacyjne.html"
+      "podstrona": "przestrzenie/centrum-operacyjne.html",
+      "opis_karty": "Główny pulpit ekosystemu: rejestr przestrzeni, Generator Przychodu i statusy sprzedaży oparte na dowodach."
     },
     {
       "id": "pilot",
@@ -68,7 +81,7 @@
       "galaz": "00",
       "rodzic": "00",
       "status": "aktywna · pilotaż",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#62c7d0",
       "przeznaczenie": "Decision OS: kontrola decyzji i diagnoza potencjału firm.",
@@ -78,7 +91,9 @@
         "centrum-operacyjne",
         "logos-ultima-fenrir"
       ],
-      "podstrona": "przestrzenie/pilot.html"
+      "podstrona": "przestrzenie/pilot.html",
+      "opis_karty": "Okno wytycznych bez limitu znaków i kontrola decyzji. Diagnoza potencjału firm jako droga do pierwszego przychodu.",
+      "tag": "Decision OS"
     },
     {
       "id": "decyzje-i-potwierdzenia",
@@ -87,7 +102,7 @@
       "galaz": "00",
       "rodzic": "00",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#e8c87a",
       "przeznaczenie": "Wszystkie decyzje właściciela w jednym miejscu.",
@@ -97,7 +112,8 @@
         "centrum-operacyjne",
         "notatnik"
       ],
-      "podstrona": "przestrzenie/decyzje-i-potwierdzenia.html"
+      "podstrona": "przestrzenie/decyzje-i-potwierdzenia.html",
+      "opis_karty": "Wszystkie decyzje właściciela w jednym miejscu: do decyzji, zrobione, odrzucone — prostym językiem."
     },
     {
       "id": "notatnik",
@@ -106,7 +122,7 @@
       "galaz": "00",
       "rodzic": "00",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#9fd8d2",
       "przeznaczenie": "Oś czasu notatek, sesji i wytycznych.",
@@ -116,7 +132,8 @@
         "logos-ultima-fenrir",
         "decyzje-i-potwierdzenia"
       ],
-      "podstrona": "przestrzenie/notatnik.html"
+      "podstrona": "przestrzenie/notatnik.html",
+      "opis_karty": "Oś czasu notatek, sesji i wytycznych Fenrira. Most między człowiekiem a agentami."
     },
     {
       "id": "zlecenia-z-facebooka",
@@ -125,7 +142,7 @@
       "galaz": "01",
       "rodzic": "01",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#7fd08a",
       "przeznaczenie": "Drobne prace programistyczne oceniane A/B/C.",
@@ -134,7 +151,8 @@
       "powiazania": [
         "centrum-operacyjne"
       ],
-      "podstrona": "przestrzenie/zlecenia-z-facebooka.html"
+      "podstrona": "przestrzenie/zlecenia-z-facebooka.html",
+      "opis_karty": "Drobne prace programistyczne z grup, oceniane w skali A/B/C. Kontakt dopiero po decyzji właściciela."
     },
     {
       "id": "olx-za-darmo",
@@ -143,7 +161,7 @@
       "galaz": "01",
       "rodzic": "01",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#a8d86e",
       "przeznaczenie": "Darmowe ogłoszenia jako okazje do odsprzedaży.",
@@ -152,7 +170,8 @@
       "powiazania": [
         "tracker-okazji"
       ],
-      "podstrona": "przestrzenie/olx-za-darmo.html"
+      "podstrona": "przestrzenie/olx-za-darmo.html",
+      "opis_karty": "Darmowe ogłoszenia z okolicy jako okazje do odsprzedaży, z uczciwą oceną potencjału."
     },
     {
       "id": "konkursy-i-dotacje",
@@ -161,7 +180,7 @@
       "galaz": "01",
       "rodzic": "01",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#d8b66a",
       "przeznaczenie": "Możliwości finansowania według realnej kwalifikacji.",
@@ -170,7 +189,8 @@
       "powiazania": [
         "konkursy-top10-nagrody"
       ],
-      "podstrona": "przestrzenie/konkursy-i-dotacje.html"
+      "podstrona": "przestrzenie/konkursy-i-dotacje.html",
+      "opis_karty": "Możliwości finansowania oceniane według realnej kwalifikacji, bez zakładania, że firma już istnieje."
     },
     {
       "id": "logos-ultima-fenrir",
@@ -179,7 +199,7 @@
       "galaz": "02",
       "rodzic": "02",
       "status": "aktywna · testy właściciela",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#d4af37",
       "przeznaczenie": "Bezdotykowy agent głosowy i warstwa ewaluacji ekosystemu.",
@@ -189,7 +209,8 @@
         "notatnik",
         "mixtape-activator"
       ],
-      "podstrona": "przestrzenie/logos-ultima-fenrir.html"
+      "podstrona": "przestrzenie/logos-ultima-fenrir.html",
+      "opis_karty": "Bezdotykowy agent głosowy: czysty pulpit z samą kulą, trwałe lekcje, ślady decyzji i inicjatywa do zatwierdzenia."
     },
     {
       "id": "mixtape-activator",
@@ -198,7 +219,7 @@
       "galaz": "02",
       "rodzic": "02",
       "status": "aktywna · fundament",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#e04fd8",
       "przeznaczenie": "Neonowy przycisk wejścia do silnika misji MixTape Core.",
@@ -208,7 +229,8 @@
         "logos-ultima-fenrir",
         "pilot"
       ],
-      "podstrona": "przestrzenie/mixtape-activator.html"
+      "podstrona": "przestrzenie/mixtape-activator.html",
+      "opis_karty": "Neonowy przycisk wejścia do silnika misji MixTape Core: plan, zatwierdzenie człowieka, wykonanie, weryfikacja."
     },
     {
       "id": "mg-product-engineering",
@@ -217,7 +239,7 @@
       "galaz": "02",
       "rodzic": "02",
       "status": "historia · koncepcja",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#8a94a8",
       "przeznaczenie": "Projekt publicznego portalu i MVP jednego problemu.",
@@ -226,7 +248,8 @@
       "powiazania": [
         "centrum-operacyjne"
       ],
-      "podstrona": "przestrzenie/mg-product-engineering.html"
+      "podstrona": "przestrzenie/mg-product-engineering.html",
+      "opis_karty": "Projekt publicznego portalu i MVP rozwiązującego jeden problem. Koncepcja w opracowaniu."
     },
     {
       "id": "kompas-cywilizacyjny",
@@ -235,7 +258,7 @@
       "galaz": "03",
       "rodzic": "03",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#5bc0be",
       "przeznaczenie": "Mapa ewolucji cywilizacji, hipoteza robocza.",
@@ -244,7 +267,8 @@
       "powiazania": [
         "ewolucja-muse"
       ],
-      "podstrona": "przestrzenie/kompas-cywilizacyjny.html"
+      "podstrona": "przestrzenie/kompas-cywilizacyjny.html",
+      "opis_karty": "Mapa ewolucji cywilizacji z wiadomościami tylko o tym, co ją naprawdę zmienia. Odświeżanie na kliknięcie."
     },
     {
       "id": "xtb",
@@ -253,7 +277,7 @@
       "galaz": "03",
       "rodzic": "03",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#e06a5a",
       "przeznaczenie": "Analiza opcji rynkowych z ryzykiem.",
@@ -263,7 +287,8 @@
         "mg-market-learning",
         "gielda-i-statystyki"
       ],
-      "podstrona": "przestrzenie/xtb.html"
+      "podstrona": "przestrzenie/xtb.html",
+      "opis_karty": "Analiza opcji rynkowych z wyjaśnieniami i ryzykiem. Bez gwarancji zysku, transakcje zawsze właściciela."
     },
     {
       "id": "ewolucja-muse",
@@ -272,7 +297,7 @@
       "galaz": "03",
       "rodzic": "03",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#b48ae0",
       "przeznaczenie": "Dziennik rozwoju agenta Muse.",
@@ -281,7 +306,8 @@
       "powiazania": [
         "logos-ultima-fenrir"
       ],
-      "podstrona": "przestrzenie/ewolucja-muse.html"
+      "podstrona": "przestrzenie/ewolucja-muse.html",
+      "opis_karty": "Dziennik rozwoju agenta: kamienie milowe, lekcje i zmiany wizerunku."
     },
     {
       "id": "zrodlo-inspiracji",
@@ -290,7 +316,7 @@
       "galaz": "03",
       "rodzic": "03",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#f0c86e",
       "przeznaczenie": "Impulsy do działania na życzenie.",
@@ -299,7 +325,8 @@
       "powiazania": [
         "wspomnienia"
       ],
-      "podstrona": "przestrzenie/zrodlo-inspiracji.html"
+      "podstrona": "przestrzenie/zrodlo-inspiracji.html",
+      "opis_karty": "Miejsce na impulsy do działania, bez harmonogramu — na życzenie."
     },
     {
       "id": "mg-market-learning",
@@ -308,7 +335,7 @@
       "galaz": "03",
       "rodzic": "03",
       "status": "historia",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#8a94a8",
       "przeznaczenie": "Dziennik hipotez i błędów uczenia się rynku.",
@@ -317,7 +344,8 @@
       "powiazania": [
         "xtb"
       ],
-      "podstrona": "przestrzenie/mg-market-learning.html"
+      "podstrona": "przestrzenie/mg-market-learning.html",
+      "opis_karty": "Dziennik hipotez i błędów uczenia się rynku. Zachowany jako historia nauki."
     },
     {
       "id": "swingers-intelligence",
@@ -326,7 +354,7 @@
       "galaz": "03",
       "rodzic": "03",
       "status": "aktywna · wersja demonstracyjna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#ffd447",
       "przeznaczenie": "Niezależna przestrzeń badawcza rynku swingerskiego 18+.",
@@ -335,7 +363,9 @@
       "powiazania": [
         "kompas-cywilizacyjny"
       ],
-      "podstrona": "swingers-intelligence.html"
+      "podstrona": "swingers-intelligence.html",
+      "opis_karty": "Niezależna przestrzeń badawcza rynku swingerskiego: globalny radar z publicznych źródeł, bez prywatnych profili.",
+      "tag": "18+"
     },
     {
       "id": "neewswek",
@@ -344,7 +374,7 @@
       "galaz": "04",
       "rodzic": "04",
       "status": "aktywna · co 2 dni",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#e04f9a",
       "przeznaczenie": "Prywatna gazeta właściciela redagowana przez Muse.",
@@ -353,7 +383,8 @@
       "powiazania": [
         "wspomnienia"
       ],
-      "podstrona": "przestrzenie/neewswek.html"
+      "podstrona": "przestrzenie/neewswek.html",
+      "opis_karty": "Prywatna gazeta właściciela redagowana przez Muse, zawsze z czymś od Muse na koniec."
     },
     {
       "id": "wspomnienia",
@@ -362,7 +393,7 @@
       "galaz": "04",
       "rodzic": "04",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#d88a5a",
       "przeznaczenie": "Opowiadania z siedmiotomowej sagi.",
@@ -372,7 +403,8 @@
         "neewswek",
         "zrodlo-inspiracji"
       ],
-      "podstrona": "przestrzenie/wspomnienia.html"
+      "podstrona": "przestrzenie/wspomnienia.html",
+      "opis_karty": "Opowiadania z siedmiotomowej sagi, w kolorach okładek. Historia życia opowiedziana na nowo."
     },
     {
       "id": "konkursy-literackie",
@@ -381,7 +413,7 @@
       "galaz": "04",
       "rodzic": "04",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#a8c86e",
       "przeznaczenie": "Polskie konkursy dla pisarza.",
@@ -390,7 +422,8 @@
       "powiazania": [
         "konkursy-i-dotacje"
       ],
-      "podstrona": "przestrzenie/konkursy-literackie.html"
+      "podstrona": "przestrzenie/konkursy-literackie.html",
+      "opis_karty": "Polskie konkursy z organizatorem, terminem i zasadami — dla pisarza, którym jest właściciel."
     },
     {
       "id": "wiadomosci-z-kosciola",
@@ -399,7 +432,7 @@
       "galaz": "04",
       "rodzic": "04",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#e8d8a8",
       "przeznaczenie": "Katolicki przegląd Polska, Watykan, wydarzenia.",
@@ -408,7 +441,8 @@
       "powiazania": [
         "neewswek"
       ],
-      "podstrona": "przestrzenie/wiadomosci-z-kosciola.html"
+      "podstrona": "przestrzenie/wiadomosci-z-kosciola.html",
+      "opis_karty": "Katolicki przegląd: Polska, Watykan, wydarzenia — streszczenie i link do źródła."
     },
     {
       "id": "ogloszenia-matrymonialne",
@@ -417,7 +451,7 @@
       "galaz": "04",
       "rodzic": "04",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#e08ab0",
       "przeznaczenie": "Publiczne ogłoszenia z regionu.",
@@ -426,7 +460,8 @@
       "powiazania": [
         "snapchat-girls-contact"
       ],
-      "podstrona": "przestrzenie/ogloszenia-matrymonialne.html"
+      "podstrona": "przestrzenie/ogloszenia-matrymonialne.html",
+      "opis_karty": "Publiczne ogłoszenia z regionu, tylko darmowy kontakt przez platformę. Życie osobiste też ma swoją przestrzeń."
     },
     {
       "id": "snapchat-girls-contact",
@@ -435,7 +470,7 @@
       "galaz": "04",
       "rodzic": "04",
       "status": "aktywna",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#f0e04f",
       "przeznaczenie": "Publicznie podane nazwy z ogłoszeń.",
@@ -444,7 +479,8 @@
       "powiazania": [
         "ogloszenia-matrymonialne"
       ],
-      "podstrona": "przestrzenie/snapchat-girls-contact.html"
+      "podstrona": "przestrzenie/snapchat-girls-contact.html",
+      "opis_karty": "Wyłącznie publicznie podane nazwy z ogłoszeń z deklaracją pełnoletności."
     },
     {
       "id": "konkursy-top10-nagrody",
@@ -453,7 +489,7 @@
       "galaz": "05",
       "rodzic": "05",
       "status": "archiwum",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#77808f",
       "przeznaczenie": "Wcześniejsze rejestry konkursów.",
@@ -462,7 +498,8 @@
       "powiazania": [
         "konkursy-i-dotacje"
       ],
-      "podstrona": "przestrzenie/konkursy-top10-nagrody.html"
+      "podstrona": "przestrzenie/konkursy-top10-nagrody.html",
+      "opis_karty": "Wcześniejsze rejestry konkursów, zastąpione jednym formatem w gałęzi przychodu."
     },
     {
       "id": "gielda-i-statystyki",
@@ -471,7 +508,7 @@
       "galaz": "05",
       "rodzic": "05",
       "status": "archiwum",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#77808f",
       "przeznaczenie": "Poprzednie podejścia do rynku.",
@@ -480,7 +517,8 @@
       "powiazania": [
         "xtb"
       ],
-      "podstrona": "przestrzenie/gielda-i-statystyki.html"
+      "podstrona": "przestrzenie/gielda-i-statystyki.html",
+      "opis_karty": "Poprzednie podejścia do rynku; aktywna analiza żyje dziś w przestrzeni XTB."
     },
     {
       "id": "tracker-okazji",
@@ -489,7 +527,7 @@
       "galaz": "05",
       "rodzic": "05",
       "status": "archiwum",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#77808f",
       "przeznaczenie": "Pierwszy rejestr okazji rynkowych.",
@@ -498,7 +536,8 @@
       "powiazania": [
         "olx-za-darmo"
       ],
-      "podstrona": "przestrzenie/tracker-okazji.html"
+      "podstrona": "przestrzenie/tracker-okazji.html",
+      "opis_karty": "Pierwszy rejestr okazji rynkowych, zastąpiony przestrzenią OLX za darmo."
     },
     {
       "id": "eksperymenty-poczatkowe",
@@ -507,7 +546,7 @@
       "galaz": "05",
       "rodzic": "05",
       "status": "archiwum",
-      "wersja": "mirror-001",
+      "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#77808f",
       "przeznaczenie": "Eksperymenty z pierwszych dni ekosystemu.",
@@ -516,7 +555,8 @@
       "powiazania": [
         "ewolucja-muse"
       ],
-      "podstrona": "przestrzenie/eksperymenty-poczatkowe.html"
+      "podstrona": "przestrzenie/eksperymenty-poczatkowe.html",
+      "opis_karty": "Eksperymenty z pierwszych dni ekosystemu. Zachowane jako ślad drogi."
     }
   ]
 }

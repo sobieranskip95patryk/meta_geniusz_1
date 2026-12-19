@@ -34,3 +34,8 @@ Adres: https://sobieranskip95patryk.github.io/meta_geniusz_1/
 - Wersja 6 (2026-12-20): Muse — SPACE MIRROR 001: centralny rejestr
   dane/przestrzenie.json (26 przestrzeni), podstrony odwzorowań w przestrzenie/,
   karty mapy połączone z podstronami, standard w DOKUMENTACJA-SPACE-MIRROR.md.
+- Wersja 7 (2026-12-20): Muse — SPACE MIRROR 002: dane/przestrzenie.json
+  jedynym źródłem danych mapy i podstron; generator narzedzia/generuj.py,
+  walidator narzedzia/waliduj.py (błędny rejestr blokuje generowanie),
+  test zgodności narzedzia/test_zgodnosci.py. Zmiana wpisu w JSON +
+  ponowne uruchomienie generatora aktualizuje mapę i podstronę.
