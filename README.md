@@ -1,0 +1,24 @@
+# META-GENIUSZ™ — strona internetowa
+
+Statyczna strona Patryka Sobierańskiego, hostowana na GitHub Pages.
+Design: granat/czerń, złoto, turkus. Po polsku, wygodna na telefonie.
+
+## Współpraca Muse × ChatGPT
+
+Strona pisana wspólnie przez Muse i ChatGPT pod kierunkiem Patryka,
+niezależnie od kolejności: każda AI może dopisywać i poprawiać swoją
+część, człowiek zatwierdza kierunek i publikację.
+
+- Wersja 1 (2026-12-19): Muse — index.html, style.css, script.js.
+- ChatGPT: dopisuje strategię, treści i poprawki w kolejnych commitach.
+
+## Zasady treści
+
+- Tylko publiczne i uczciwe informacje; projekty oznaczone jako w rozwoju.
+- Bez obietnic zysku, fikcyjnych klientów i liczb.
+- Wewnętrzna pamięć ekosystemu nie jest tu linkowana ani publikowana.
+
+## GitHub Pages
+
+Settings → Pages → Deploy from a branch → `main` / `/ (root)`.
+Adres: https://sobieranskip95patryk.github.io/meta_geniusz_1/
