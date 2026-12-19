@@ -1,0 +1,522 @@
+{
+  "system": "META-GENIUSZ™ SPACE MIRROR",
+  "wersja": "001",
+  "architektura": "MG-UNIFIED-ARCH-004",
+  "aktualizacja": "2026-12-20",
+  "zasada": "Odwzorowanie publiczne: mapa i opis, nie kopia prywatnego wnętrza przestrzeni.",
+  "warstwa_przekrojowa": {
+    "id": "fenrir",
+    "nazwa": "Fenrir",
+    "rola": "ewaluacja i ewolucja nad całą piramidą; analizuje i kwestionuje, nie wykonuje"
+  },
+  "galezie": [
+    {
+      "id": "00",
+      "nazwa": "Centrum Operacyjne",
+      "rodzic": null
+    },
+    {
+      "id": "01",
+      "nazwa": "Generator Przychodu",
+      "rodzic": null
+    },
+    {
+      "id": "02",
+      "nazwa": "Laboratorium Technologii",
+      "rodzic": null
+    },
+    {
+      "id": "03",
+      "nazwa": "Rozwój i Inteligencja",
+      "rodzic": null
+    },
+    {
+      "id": "04",
+      "nazwa": "Życie i Czytanie",
+      "rodzic": null
+    },
+    {
+      "id": "05",
+      "nazwa": "Archiwum",
+      "rodzic": null
+    }
+  ],
+  "przestrzenie": [
+    {
+      "id": "centrum-operacyjne",
+      "kod": "00.1",
+      "nazwa": "Centrum Operacyjne",
+      "galaz": "00",
+      "rodzic": "00",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#d8b66a",
+      "przeznaczenie": "Główny pulpit ekosystemu i rejestr hierarchii.",
+      "funkcje_rzeczywiste": "Rejestr przestrzeni, Generator Przychodu, statusy sprzedaży oparte na dowodach.",
+      "koncepcje": "Rozbudowa pulpitów decyzyjnych.",
+      "powiazania": [
+        "pilot",
+        "decyzje-i-potwierdzenia"
+      ],
+      "podstrona": "przestrzenie/centrum-operacyjne.html"
+    },
+    {
+      "id": "pilot",
+      "kod": "00.2",
+      "nazwa": "PILOT",
+      "galaz": "00",
+      "rodzic": "00",
+      "status": "aktywna · pilotaż",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#62c7d0",
+      "przeznaczenie": "Decision OS: kontrola decyzji i diagnoza potencjału firm.",
+      "funkcje_rzeczywiste": "Okno wytycznych bez limitu znaków, rejestr sprzedaży, eksperyment diagnozy.",
+      "koncepcje": "Płatna diagnoza jako produkt pilotażowy.",
+      "powiazania": [
+        "centrum-operacyjne",
+        "logos-ultima-fenrir"
+      ],
+      "podstrona": "przestrzenie/pilot.html"
+    },
+    {
+      "id": "decyzje-i-potwierdzenia",
+      "kod": "00.3",
+      "nazwa": "Decyzje i potwierdzenia",
+      "galaz": "00",
+      "rodzic": "00",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#e8c87a",
+      "przeznaczenie": "Wszystkie decyzje właściciela w jednym miejscu.",
+      "funkcje_rzeczywiste": "Zakładki do decyzji, zrobione i odrzucone prostym językiem.",
+      "koncepcje": "Powiązanie decyzji z wynikami misji.",
+      "powiazania": [
+        "centrum-operacyjne",
+        "notatnik"
+      ],
+      "podstrona": "przestrzenie/decyzje-i-potwierdzenia.html"
+    },
+    {
+      "id": "notatnik",
+      "kod": "00.4",
+      "nazwa": "Notatnik",
+      "galaz": "00",
+      "rodzic": "00",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#9fd8d2",
+      "przeznaczenie": "Oś czasu notatek, sesji i wytycznych.",
+      "funkcje_rzeczywiste": "Wpisy, filtry, wyszukiwanie, sesje Fenrira.",
+      "koncepcje": "Most wiedzy między agentami.",
+      "powiazania": [
+        "logos-ultima-fenrir",
+        "decyzje-i-potwierdzenia"
+      ],
+      "podstrona": "przestrzenie/notatnik.html"
+    },
+    {
+      "id": "zlecenia-z-facebooka",
+      "kod": "01.5",
+      "nazwa": "Zlecenia z Facebooka",
+      "galaz": "01",
+      "rodzic": "01",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#7fd08a",
+      "przeznaczenie": "Drobne prace programistyczne oceniane A/B/C.",
+      "funkcje_rzeczywiste": "Rejestr ogłoszeń i kwalifikacja; kontakt po decyzji właściciela.",
+      "koncepcje": "Automatyczne dopasowanie zleceń.",
+      "powiazania": [
+        "centrum-operacyjne"
+      ],
+      "podstrona": "przestrzenie/zlecenia-z-facebooka.html"
+    },
+    {
+      "id": "olx-za-darmo",
+      "kod": "01.6",
+      "nazwa": "OLX za darmo",
+      "galaz": "01",
+      "rodzic": "01",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#a8d86e",
+      "przeznaczenie": "Darmowe ogłoszenia jako okazje do odsprzedaży.",
+      "funkcje_rzeczywiste": "Ocena A/B/C i raport nowych okazji.",
+      "koncepcje": "Lepsza wycena potencjału.",
+      "powiazania": [
+        "tracker-okazji"
+      ],
+      "podstrona": "przestrzenie/olx-za-darmo.html"
+    },
+    {
+      "id": "konkursy-i-dotacje",
+      "kod": "01.7",
+      "nazwa": "Konkursy i dotacje",
+      "galaz": "01",
+      "rodzic": "01",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#d8b66a",
+      "przeznaczenie": "Możliwości finansowania według realnej kwalifikacji.",
+      "funkcje_rzeczywiste": "Rejestry konkursów i ocena dopasowania.",
+      "koncepcje": "Ścieżki finansowania firmy.",
+      "powiazania": [
+        "konkursy-top10-nagrody"
+      ],
+      "podstrona": "przestrzenie/konkursy-i-dotacje.html"
+    },
+    {
+      "id": "logos-ultima-fenrir",
+      "kod": "02.8",
+      "nazwa": "LOGOS ULTIMA / Fenrir",
+      "galaz": "02",
+      "rodzic": "02",
+      "status": "aktywna · testy właściciela",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#d4af37",
+      "przeznaczenie": "Bezdotykowy agent głosowy i warstwa ewaluacji ekosystemu.",
+      "funkcje_rzeczywiste": "Czysty pulpit z kulą, lekcje, ślady decyzji, inicjatywy +/−.",
+      "koncepcje": "Dojrzewanie do mierzalnej niezawodności.",
+      "powiazania": [
+        "notatnik",
+        "mixtape-activator"
+      ],
+      "podstrona": "przestrzenie/logos-ultima-fenrir.html"
+    },
+    {
+      "id": "mixtape-activator",
+      "kod": "02.9",
+      "nazwa": "MixTape Activator",
+      "galaz": "02",
+      "rodzic": "02",
+      "status": "aktywna · fundament",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#e04fd8",
+      "przeznaczenie": "Neonowy przycisk wejścia do silnika misji MixTape Core.",
+      "funkcje_rzeczywiste": "Przycisk, status aktywacji i licznik.",
+      "koncepcje": "Mission Engine, Quality Gate, Mission Recorder.",
+      "powiazania": [
+        "logos-ultima-fenrir",
+        "pilot"
+      ],
+      "podstrona": "przestrzenie/mixtape-activator.html"
+    },
+    {
+      "id": "mg-product-engineering",
+      "kod": "02.10",
+      "nazwa": "MG-PRODUCT-ENGINEERING",
+      "galaz": "02",
+      "rodzic": "02",
+      "status": "historia · koncepcja",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#8a94a8",
+      "przeznaczenie": "Projekt publicznego portalu i MVP jednego problemu.",
+      "funkcje_rzeczywiste": "Dokumentacja koncepcji i decyzji projektowych.",
+      "koncepcje": "Portal jako produkt.",
+      "powiazania": [
+        "centrum-operacyjne"
+      ],
+      "podstrona": "przestrzenie/mg-product-engineering.html"
+    },
+    {
+      "id": "kompas-cywilizacyjny",
+      "kod": "03.11",
+      "nazwa": "Kompas Cywilizacyjny",
+      "galaz": "03",
+      "rodzic": "03",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#5bc0be",
+      "przeznaczenie": "Mapa ewolucji cywilizacji, hipoteza robocza.",
+      "funkcje_rzeczywiste": "Wiadomości o ewolucji cywilizacji, odświeżanie na kliknięcie, historia wpisów.",
+      "koncepcje": "Lepsze źródła i kategorie.",
+      "powiazania": [
+        "ewolucja-muse"
+      ],
+      "podstrona": "przestrzenie/kompas-cywilizacyjny.html"
+    },
+    {
+      "id": "xtb",
+      "kod": "03.12",
+      "nazwa": "XTB",
+      "galaz": "03",
+      "rodzic": "03",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#e06a5a",
+      "przeznaczenie": "Analiza opcji rynkowych z ryzykiem.",
+      "funkcje_rzeczywiste": "Opcje z wyjaśnieniami; transakcje wyłącznie właściciela.",
+      "koncepcje": "Dziennik hipotez rynkowych.",
+      "powiazania": [
+        "mg-market-learning",
+        "gielda-i-statystyki"
+      ],
+      "podstrona": "przestrzenie/xtb.html"
+    },
+    {
+      "id": "ewolucja-muse",
+      "kod": "03.13",
+      "nazwa": "Ewolucja Muse",
+      "galaz": "03",
+      "rodzic": "03",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#b48ae0",
+      "przeznaczenie": "Dziennik rozwoju agenta Muse.",
+      "funkcje_rzeczywiste": "Kamienie milowe, lekcje i zmiany wizerunku.",
+      "koncepcje": "Mierzalne etapy rozwoju.",
+      "powiazania": [
+        "logos-ultima-fenrir"
+      ],
+      "podstrona": "przestrzenie/ewolucja-muse.html"
+    },
+    {
+      "id": "zrodlo-inspiracji",
+      "kod": "03.14",
+      "nazwa": "Źródło inspiracji i motywacji",
+      "galaz": "03",
+      "rodzic": "03",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#f0c86e",
+      "przeznaczenie": "Impulsy do działania na życzenie.",
+      "funkcje_rzeczywiste": "Treści inspiracyjne bez harmonogramu.",
+      "koncepcje": "Personalizacja impulsów.",
+      "powiazania": [
+        "wspomnienia"
+      ],
+      "podstrona": "przestrzenie/zrodlo-inspiracji.html"
+    },
+    {
+      "id": "mg-market-learning",
+      "kod": "03.15",
+      "nazwa": "MG-MARKET-LEARNING",
+      "galaz": "03",
+      "rodzic": "03",
+      "status": "historia",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#8a94a8",
+      "przeznaczenie": "Dziennik hipotez i błędów uczenia się rynku.",
+      "funkcje_rzeczywiste": "Zachowana historia nauki.",
+      "koncepcje": "Wznowienie po decyzji właściciela.",
+      "powiazania": [
+        "xtb"
+      ],
+      "podstrona": "przestrzenie/mg-market-learning.html"
+    },
+    {
+      "id": "swingers-intelligence",
+      "kod": "03.16",
+      "nazwa": "SWINGERS INTELLIGENCE™",
+      "galaz": "03",
+      "rodzic": "03",
+      "status": "aktywna · wersja demonstracyjna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#ffd447",
+      "przeznaczenie": "Niezależna przestrzeń badawcza rynku swingerskiego 18+.",
+      "funkcje_rzeczywiste": "Globalny radar z publicznych źródeł, filtry i karty kategorii, bez prywatnych profili.",
+      "koncepcje": "Codzienny raport ze źródłami i datami.",
+      "powiazania": [
+        "kompas-cywilizacyjny"
+      ],
+      "podstrona": "swingers-intelligence.html"
+    },
+    {
+      "id": "neewswek",
+      "kod": "04.17",
+      "nazwa": "NeewSwek",
+      "galaz": "04",
+      "rodzic": "04",
+      "status": "aktywna · co 2 dni",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#e04f9a",
+      "przeznaczenie": "Prywatna gazeta właściciela redagowana przez Muse.",
+      "funkcje_rzeczywiste": "Wydania co 2 dni, zawsze coś od Muse na koniec.",
+      "koncepcje": "Archiwum drogi META-GENIUSZ™.",
+      "powiazania": [
+        "wspomnienia"
+      ],
+      "podstrona": "przestrzenie/neewswek.html"
+    },
+    {
+      "id": "wspomnienia",
+      "kod": "04.18",
+      "nazwa": "Wspomnienia",
+      "galaz": "04",
+      "rodzic": "04",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#d88a5a",
+      "przeznaczenie": "Opowiadania z siedmiotomowej sagi.",
+      "funkcje_rzeczywiste": "Wpisy w kolorach okładek, filtry i wspomnienie na dziś.",
+      "koncepcje": "Kolejne porcje opowiadań.",
+      "powiazania": [
+        "neewswek",
+        "zrodlo-inspiracji"
+      ],
+      "podstrona": "przestrzenie/wspomnienia.html"
+    },
+    {
+      "id": "konkursy-literackie",
+      "kod": "04.19",
+      "nazwa": "Konkursy literackie i poetyckie",
+      "galaz": "04",
+      "rodzic": "04",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#a8c86e",
+      "przeznaczenie": "Polskie konkursy dla pisarza.",
+      "funkcje_rzeczywiste": "Organizator, termin, nagrody i zasady.",
+      "koncepcje": "Śledzenie zgłoszeń.",
+      "powiazania": [
+        "konkursy-i-dotacje"
+      ],
+      "podstrona": "przestrzenie/konkursy-literackie.html"
+    },
+    {
+      "id": "wiadomosci-z-kosciola",
+      "kod": "04.20",
+      "nazwa": "Wiadomości z Kościoła",
+      "galaz": "04",
+      "rodzic": "04",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#e8d8a8",
+      "przeznaczenie": "Katolicki przegląd Polska, Watykan, wydarzenia.",
+      "funkcje_rzeczywiste": "Streszczenie i link do źródła.",
+      "koncepcje": "Regularny przegląd.",
+      "powiazania": [
+        "neewswek"
+      ],
+      "podstrona": "przestrzenie/wiadomosci-z-kosciola.html"
+    },
+    {
+      "id": "ogloszenia-matrymonialne",
+      "kod": "04.21",
+      "nazwa": "Ogłoszenia matrymonialne",
+      "galaz": "04",
+      "rodzic": "04",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#e08ab0",
+      "przeznaczenie": "Publiczne ogłoszenia z regionu.",
+      "funkcje_rzeczywiste": "Tylko darmowy kontakt przez platformę.",
+      "koncepcje": "Lepsze filtrowanie regionu.",
+      "powiazania": [
+        "snapchat-girls-contact"
+      ],
+      "podstrona": "przestrzenie/ogloszenia-matrymonialne.html"
+    },
+    {
+      "id": "snapchat-girls-contact",
+      "kod": "04.22",
+      "nazwa": "Snapchat girls contact",
+      "galaz": "04",
+      "rodzic": "04",
+      "status": "aktywna",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#f0e04f",
+      "przeznaczenie": "Publicznie podane nazwy z ogłoszeń.",
+      "funkcje_rzeczywiste": "Wyłącznie nazwy z deklaracją pełnoletności.",
+      "koncepcje": "Weryfikacja aktualności.",
+      "powiazania": [
+        "ogloszenia-matrymonialne"
+      ],
+      "podstrona": "przestrzenie/snapchat-girls-contact.html"
+    },
+    {
+      "id": "konkursy-top10-nagrody",
+      "kod": "05.23",
+      "nazwa": "Konkursy Top 10 / z Nagrodami",
+      "galaz": "05",
+      "rodzic": "05",
+      "status": "archiwum",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#77808f",
+      "przeznaczenie": "Wcześniejsze rejestry konkursów.",
+      "funkcje_rzeczywiste": "Zachowana historia, zastąpiona jednym formatem.",
+      "koncepcje": "Przywrócenie tylko po decyzji.",
+      "powiazania": [
+        "konkursy-i-dotacje"
+      ],
+      "podstrona": "przestrzenie/konkursy-top10-nagrody.html"
+    },
+    {
+      "id": "gielda-i-statystyki",
+      "kod": "05.24",
+      "nazwa": "Giełda i Statystyki",
+      "galaz": "05",
+      "rodzic": "05",
+      "status": "archiwum",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#77808f",
+      "przeznaczenie": "Poprzednie podejścia do rynku.",
+      "funkcje_rzeczywiste": "Zachowana historia; aktywna analiza w XTB.",
+      "koncepcje": "Brak planu wznowienia.",
+      "powiazania": [
+        "xtb"
+      ],
+      "podstrona": "przestrzenie/gielda-i-statystyki.html"
+    },
+    {
+      "id": "tracker-okazji",
+      "kod": "05.25",
+      "nazwa": "Tracker okazji",
+      "galaz": "05",
+      "rodzic": "05",
+      "status": "archiwum",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#77808f",
+      "przeznaczenie": "Pierwszy rejestr okazji rynkowych.",
+      "funkcje_rzeczywiste": "Zachowana historia; zastąpiony OLX za darmo.",
+      "koncepcje": "Brak planu wznowienia.",
+      "powiazania": [
+        "olx-za-darmo"
+      ],
+      "podstrona": "przestrzenie/tracker-okazji.html"
+    },
+    {
+      "id": "eksperymenty-poczatkowe",
+      "kod": "05.26",
+      "nazwa": "Licznik Szansy · Like STRIKE · MarketplaceToken",
+      "galaz": "05",
+      "rodzic": "05",
+      "status": "archiwum",
+      "wersja": "mirror-001",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#77808f",
+      "przeznaczenie": "Eksperymenty z pierwszych dni ekosystemu.",
+      "funkcje_rzeczywiste": "Zachowane jako ślad drogi.",
+      "koncepcje": "Brak planu wznowienia.",
+      "powiazania": [
+        "ewolucja-muse"
+      ],
+      "podstrona": "przestrzenie/eksperymenty-poczatkowe.html"
+    }
+  ]
+}

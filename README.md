@@ -31,3 +31,6 @@ Adres: https://sobieranskip95patryk.github.io/meta_geniusz_1/
   ze statusami, interaktywne filtrowanie gałęzi.
 - Wersja 5 (2026-12-19): Muse — podstrona SWINGERS INTELLIGENCE™ (globalny radar
   rynku 18+, wersja demonstracyjna 001) i karta w mapie przestrzeni (gałąź 03).
+- Wersja 6 (2026-12-20): Muse — SPACE MIRROR 001: centralny rejestr
+  dane/przestrzenie.json (26 przestrzeni), podstrony odwzorowań w przestrzenie/,
+  karty mapy połączone z podstronami, standard w DOKUMENTACJA-SPACE-MIRROR.md.
