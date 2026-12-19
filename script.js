@@ -24,3 +24,21 @@ document.querySelectorAll(".card").forEach((card) => {
     card.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100) + "%");
   });
 });
+
+// Mapa przestrzeni: filtrowanie gałęzi piramidy 00–05.
+document.querySelectorAll(".branch-btn").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".branch-btn").forEach((b) => b.classList.toggle("active", b === btn));
+    const branch = btn.dataset.branch;
+    document.querySelectorAll(".space").forEach((card) => {
+      card.classList.toggle("hidden-branch", branch !== "all" && card.dataset.branch !== branch);
+    });
+    document.querySelectorAll("[data-branch-head]").forEach((head) => {
+      head.classList.toggle("hidden-branch", branch !== "all" && head.dataset.branchHead !== branch);
+    });
+    document.querySelectorAll(".spaces").forEach((grid) => {
+      const anyVisible = [...grid.children].some((c) => !c.classList.contains("hidden-branch"));
+      grid.classList.toggle("hidden-branch", !anyVisible);
+    });
+  });
+});

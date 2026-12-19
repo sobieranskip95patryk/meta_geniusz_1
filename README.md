@@ -26,3 +26,6 @@ Settings → Pages → Deploy from a branch → `main` / `/ (root)`.
 Adres: https://sobieranskip95patryk.github.io/meta_geniusz_1/
 - Wersja 3 (2026-12-19): koncepcja ChatGPT przekazana przez Patryka — cyfrowa
   opowieść „Historia, która trwa”, siedem rozdziałów, trzy głosy, kronika XII 2026.
+- Wersja 4 (2026-12-19): Muse — mapa przestrzeni ekosystemu według
+  MG-UNIFIED-ARCH-004: gałęzie 00–05, Fenrir warstwą przekrojową, 25 przestrzeni
+  ze statusami, interaktywne filtrowanie gałęzi.
