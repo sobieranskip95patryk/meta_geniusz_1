@@ -24,3 +24,5 @@ część, człowiek zatwierdza kierunek i publikację.
 
 Settings → Pages → Deploy from a branch → `main` / `/ (root)`.
 Adres: https://sobieranskip95patryk.github.io/meta_geniusz_1/
+- Wersja 3 (2026-12-19): koncepcja ChatGPT przekazana przez Patryka — cyfrowa
+  opowieść „Historia, która trwa”, siedem rozdziałów, trzy głosy, kronika XII 2026.

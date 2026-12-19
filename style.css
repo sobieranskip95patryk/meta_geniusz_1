@@ -107,3 +107,22 @@ footer{border-top:1px solid var(--line);padding:2.2rem 1.25rem;text-align:center
   .section{padding:3rem 1.1rem}
   .nav{justify-content:center;text-align:center}
 }
+
+/* opowieść: rozdziały, motto, głosy, kronika */
+.motto{font-size:clamp(1.15rem,2.8vw,1.5rem);font-style:italic;color:var(--gold);
+  border-left:3px solid var(--gold);padding:.4rem 0 .4rem 1.2rem;max-width:42rem;margin:0 0 2.2rem}
+.chapter{padding-top:4.5rem;padding-bottom:4.5rem}
+.chapter-no{color:var(--turq);letter-spacing:.24em;text-transform:uppercase;font-size:.78rem;margin-bottom:.6rem}
+.voice{background:var(--card);border:1px solid rgba(227,192,120,.35);border-radius:var(--radius);
+  padding:1.5rem;max-width:44rem}
+.voice strong{color:var(--gold);display:block;margin-bottom:.5rem;letter-spacing:.04em}
+.voice p{font-style:italic;color:var(--text);font-size:1.08rem}
+.timeline{list-style:none;max-width:48rem;position:relative;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--gold),var(--turq))}
+.timeline li{position:relative;padding:0 0 1.6rem 1.2rem;display:flex;gap:1.1rem;flex-wrap:wrap}
+.timeline li::before{content:"";position:absolute;left:-1.4rem;top:7px;width:12px;height:12px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 16px rgba(227,192,120,.8)}
+.timeline time{color:var(--turq);font-weight:800;min-width:4.2rem;letter-spacing:.05em}
+.timeline strong{display:block;margin-bottom:.25rem}
+.timeline span{color:var(--muted)}
