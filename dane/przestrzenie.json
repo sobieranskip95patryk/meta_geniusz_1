@@ -1,606 +1,631 @@
 {
-  "system": "META-GENIUSZ™ SPACE MIRROR",
-  "wersja": "002",
-  "architektura": "MG-UNIFIED-ARCH-004",
-  "aktualizacja": "2026-12-20",
-  "zasada": "Odwzorowanie publiczne: mapa i opis, nie kopia prywatnego wnętrza przestrzeni.",
-  "warstwa_przekrojowa": {
-    "id": "fenrir",
-    "nazwa": "Fenrir",
-    "rola": "ewaluacja i ewolucja nad całą piramidą; analizuje i kwestionuje, nie wykonuje"
+ "system": "META-GENIUSZ™ SPACE MIRROR",
+ "wersja": "002",
+ "architektura": "MG-UNIFIED-ARCH-004",
+ "aktualizacja": "2026-12-20",
+ "zasada": "Odwzorowanie publiczne: mapa i opis, nie kopia prywatnego wnętrza przestrzeni.",
+ "warstwa_przekrojowa": {
+  "id": "fenrir",
+  "nazwa": "Fenrir",
+  "rola": "ewaluacja i ewolucja nad całą piramidą; analizuje i kwestionuje, nie wykonuje"
+ },
+ "galezie": [
+  {
+   "id": "00",
+   "nazwa": "Centrum Operacyjne",
+   "rodzic": null,
+   "opis": "Pulpit dowodzenia: decyzje, rejestr hierarchii i jeden wektor działania.",
+   "etykieta_filtra": "00 Centrum"
   },
-  "galezie": [
-    {
-      "id": "00",
-      "nazwa": "Centrum Operacyjne",
-      "rodzic": null,
-      "opis": "Pulpit dowodzenia: decyzje, rejestr hierarchii i jeden wektor działania.",
-      "etykieta_filtra": "00 Centrum"
-    },
-    {
-      "id": "01",
-      "nazwa": "Generator Przychodu",
-      "rodzic": null,
-      "opis": "Pełny cykl: strategia, rynek, oferta, sprzedaż, realizacja, wyniki. Przychód liczy się dopiero z potwierdzonej płatności.",
-      "etykieta_filtra": "01 Generator Przychodu"
-    },
-    {
-      "id": "02",
-      "nazwa": "Laboratorium Technologii",
-      "rodzic": null,
-      "opis": "Tu idea zamienia się w mechanizmy: głos, misje, prototypy.",
-      "etykieta_filtra": "02 Laboratorium Technologii"
-    },
-    {
-      "id": "03",
-      "nazwa": "Rozwój i Inteligencja",
-      "rodzic": null,
-      "opis": "Obserwacja świata i uczenie się: fakty oddzielone od hipotez, źródła i daty.",
-      "etykieta_filtra": "03 Rozwój i Inteligencja"
-    },
-    {
-      "id": "04",
-      "nazwa": "Życie i Czytanie",
-      "rodzic": null,
-      "opis": "Codzienna dawka czytania i życie poza systemem — bo ekosystem służy człowiekowi, nie odwrotnie.",
-      "etykieta_filtra": "04 Życie i Czytanie"
-    },
-    {
-      "id": "05",
-      "nazwa": "Archiwum",
-      "rodzic": null,
-      "opis": "Nic nie ginie: zakończone eksperymenty zostają jako historia, z możliwością przywrócenia.",
-      "etykieta_filtra": "05 Archiwum"
-    }
-  ],
-  "przestrzenie": [
-    {
-      "id": "centrum-operacyjne",
-      "kod": "00.1",
-      "nazwa": "Centrum Operacyjne",
-      "galaz": "00",
-      "rodzic": "00",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#d8b66a",
-      "przeznaczenie": "Główny pulpit ekosystemu i rejestr hierarchii.",
-      "funkcje_rzeczywiste": "Rejestr przestrzeni, Generator Przychodu, statusy sprzedaży oparte na dowodach.",
-      "koncepcje": "Rozbudowa pulpitów decyzyjnych.",
-      "powiazania": [
-        "pilot",
-        "decyzje-i-potwierdzenia"
-      ],
-      "podstrona": "przestrzenie/centrum-operacyjne.html",
-      "opis_karty": "Główny pulpit ekosystemu: rejestr przestrzeni, Generator Przychodu i statusy sprzedaży oparte na dowodach."
-    },
-    {
-      "id": "pilot",
-      "kod": "00.2",
-      "nazwa": "PILOT",
-      "galaz": "00",
-      "rodzic": "00",
-      "status": "aktywna · pilotaż",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#62c7d0",
-      "przeznaczenie": "Decision OS: kontrola decyzji i diagnoza potencjału firm.",
-      "funkcje_rzeczywiste": "Okno wytycznych bez limitu znaków, rejestr sprzedaży, eksperyment diagnozy.",
-      "koncepcje": "Płatna diagnoza jako produkt pilotażowy.",
-      "powiazania": [
-        "centrum-operacyjne",
-        "logos-ultima-fenrir"
-      ],
-      "podstrona": "przestrzenie/pilot.html",
-      "opis_karty": "Okno wytycznych bez limitu znaków i kontrola decyzji. Diagnoza potencjału firm jako droga do pierwszego przychodu.",
-      "tag": "Decision OS"
-    },
-    {
-      "id": "decyzje-i-potwierdzenia",
-      "kod": "00.3",
-      "nazwa": "Decyzje i potwierdzenia",
-      "galaz": "00",
-      "rodzic": "00",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#e8c87a",
-      "przeznaczenie": "Wszystkie decyzje właściciela w jednym miejscu.",
-      "funkcje_rzeczywiste": "Zakładki do decyzji, zrobione i odrzucone prostym językiem.",
-      "koncepcje": "Powiązanie decyzji z wynikami misji.",
-      "powiazania": [
-        "centrum-operacyjne",
-        "notatnik"
-      ],
-      "podstrona": "przestrzenie/decyzje-i-potwierdzenia.html",
-      "opis_karty": "Wszystkie decyzje właściciela w jednym miejscu: do decyzji, zrobione, odrzucone — prostym językiem."
-    },
-    {
-      "id": "notatnik",
-      "kod": "00.4",
-      "nazwa": "Notatnik",
-      "galaz": "00",
-      "rodzic": "00",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#9fd8d2",
-      "przeznaczenie": "Oś czasu notatek, sesji i wytycznych.",
-      "funkcje_rzeczywiste": "Wpisy, filtry, wyszukiwanie, sesje Fenrira.",
-      "koncepcje": "Most wiedzy między agentami.",
-      "powiazania": [
-        "logos-ultima-fenrir",
-        "decyzje-i-potwierdzenia"
-      ],
-      "podstrona": "przestrzenie/notatnik.html",
-      "opis_karty": "Oś czasu notatek, sesji i wytycznych Fenrira. Most między człowiekiem a agentami."
-    },
-    {
-      "id": "zlecenia-z-facebooka",
-      "kod": "01.5",
-      "nazwa": "Zlecenia z Facebooka",
-      "galaz": "01",
-      "rodzic": "01",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#7fd08a",
-      "przeznaczenie": "Drobne prace programistyczne oceniane A/B/C.",
-      "funkcje_rzeczywiste": "Rejestr ogłoszeń i kwalifikacja; kontakt po decyzji właściciela.",
-      "koncepcje": "Automatyczne dopasowanie zleceń.",
-      "powiazania": [
-        "centrum-operacyjne"
-      ],
-      "podstrona": "przestrzenie/zlecenia-z-facebooka.html",
-      "opis_karty": "Drobne prace programistyczne z grup, oceniane w skali A/B/C. Kontakt dopiero po decyzji właściciela."
-    },
-    {
-      "id": "olx-za-darmo",
-      "kod": "01.6",
-      "nazwa": "OLX za darmo",
-      "galaz": "01",
-      "rodzic": "01",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#a8d86e",
-      "przeznaczenie": "Darmowe ogłoszenia jako okazje do odsprzedaży.",
-      "funkcje_rzeczywiste": "Ocena A/B/C i raport nowych okazji.",
-      "koncepcje": "Lepsza wycena potencjału.",
-      "powiazania": [
-        "tracker-okazji"
-      ],
-      "podstrona": "przestrzenie/olx-za-darmo.html",
-      "opis_karty": "Darmowe ogłoszenia z okolicy jako okazje do odsprzedaży, z uczciwą oceną potencjału."
-    },
-    {
-      "id": "konkursy-i-dotacje",
-      "kod": "01.7",
-      "nazwa": "Konkursy i dotacje",
-      "galaz": "01",
-      "rodzic": "01",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#d8b66a",
-      "przeznaczenie": "Możliwości finansowania według realnej kwalifikacji.",
-      "funkcje_rzeczywiste": "Rejestry konkursów i ocena dopasowania.",
-      "koncepcje": "Ścieżki finansowania firmy.",
-      "powiazania": [
-        "konkursy-top10-nagrody"
-      ],
-      "podstrona": "przestrzenie/konkursy-i-dotacje.html",
-      "opis_karty": "Możliwości finansowania oceniane według realnej kwalifikacji, bez zakładania, że firma już istnieje."
-    },
-    {
-      "id": "logos-ultima-fenrir",
-      "kod": "02.8",
-      "nazwa": "LOGOS ULTIMA / Fenrir",
-      "galaz": "02",
-      "rodzic": "02",
-      "status": "aktywna · testy właściciela",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#d4af37",
-      "przeznaczenie": "Bezdotykowy agent głosowy i warstwa ewaluacji ekosystemu.",
-      "funkcje_rzeczywiste": "Czysty pulpit z kulą, lekcje, ślady decyzji, inicjatywy +/−.",
-      "koncepcje": "Dojrzewanie do mierzalnej niezawodności.",
-      "powiazania": [
-        "notatnik",
-        "mixtape-activator"
-      ],
-      "podstrona": "przestrzenie/logos-ultima-fenrir.html",
-      "opis_karty": "Bezdotykowy agent głosowy: czysty pulpit z samą kulą, trwałe lekcje, ślady decyzji i inicjatywa do zatwierdzenia."
-    },
-    {
-      "id": "mixtape-activator",
-      "kod": "02.9",
-      "nazwa": "MixTape Activator",
-      "galaz": "02",
-      "rodzic": "02",
-      "status": "aktywna · fundament",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#e04fd8",
-      "przeznaczenie": "Neonowy przycisk wejścia do silnika misji MixTape Core.",
-      "funkcje_rzeczywiste": "Przycisk, status aktywacji i licznik.",
-      "koncepcje": "Mission Engine, Quality Gate, Mission Recorder.",
-      "powiazania": [
-        "logos-ultima-fenrir",
-        "pilot"
-      ],
-      "podstrona": "przestrzenie/mixtape-activator.html",
-      "opis_karty": "Neonowy przycisk wejścia do silnika misji MixTape Core: plan, zatwierdzenie człowieka, wykonanie, weryfikacja."
-    },
-    {
-      "id": "mg-product-engineering",
-      "kod": "02.10",
-      "nazwa": "MG-PRODUCT-ENGINEERING",
-      "galaz": "02",
-      "rodzic": "02",
-      "status": "historia · koncepcja",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#8a94a8",
-      "przeznaczenie": "Projekt publicznego portalu i MVP jednego problemu.",
-      "funkcje_rzeczywiste": "Dokumentacja koncepcji i decyzji projektowych.",
-      "koncepcje": "Portal jako produkt.",
-      "powiazania": [
-        "centrum-operacyjne"
-      ],
-      "podstrona": "przestrzenie/mg-product-engineering.html",
-      "opis_karty": "Projekt publicznego portalu i MVP rozwiązującego jeden problem. Koncepcja w opracowaniu."
-    },
-    {
-      "id": "cookie-engine",
-      "kod": "02.27",
-      "nazwa": "COOKIE ENGINE",
-      "galaz": "02",
-      "rodzic": "02",
-      "status": "aktywna · prototyp v1.0",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#e8a84f",
-      "przeznaczenie": "Osobny filar META-GENIUSZ™ SYSTEM: obsługa zgód cookies, kategorii, zapisywania preferencji i wycofywania zgody, wyłącznie wewnątrz META-GENIUSZ™.",
-      "funkcje_rzeczywiste": "Prototyp v1.0 według stanu podanego przez właściciela; historyczne testy 10/10 logiki i 5/5 Chromium oznaczone jako dostarczone, bez dowodów w repozytoriach na dzień 2026-12-20.",
-      "koncepcje": "Integracja z Browser/Data Core i MixTape Activator, potem Przycisk Przyszłości. Zasada izolacji: całkowita izolacja od GLOBAL WEB, bez współdzielenia cookies, sesji, historii, uprawnień ani automatycznego transferu.",
-      "powiazania": [
-        "cookie-marketplace",
-        "mixtape-activator"
-      ],
-      "podstrona": "przestrzenie/cookie-engine.html",
-      "opis_karty": "Filar zgód cookies wewnątrz META-GENIUSZ™: kategorie, preferencje i wycofywanie zgody. Całkowita izolacja od GLOBAL WEB.",
-      "tag": "Izolacja MG SYSTEM"
-    },
-    {
-      "id": "cookie-marketplace",
-      "kod": "02.28",
-      "nazwa": "COOKIE MARKETPLACE",
-      "galaz": "02",
-      "rodzic": "02",
-      "status": "aktywna · koncepcja zaplanowana",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#c98a3f",
-      "przeznaczenie": "Zaplanowany rynek pakietów, modułów i zastosowań opartych na dozwolonych sygnałach cookies, wyłącznie wewnątrz META-GENIUSZ™.",
-      "funkcje_rzeczywiste": "Brak działającego rynku na dzień 2026-12-20; etap COOKIE MARKETPLACE 002 czeka na osobną decyzję właściciela.",
-      "koncepcje": "Otwarty rynek modułów na bazie COOKIE ENGINE, integracja z Browser/Data Core i MixTape Activator, potem Przycisk Przyszłości. Zasada izolacji: całkowita izolacja od GLOBAL WEB, bez współdzielenia cookies, sesji, historii, uprawnień ani automatycznego transferu.",
-      "powiazania": [
-        "cookie-engine",
-        "mixtape-activator"
-      ],
-      "podstrona": "przestrzenie/cookie-marketplace.html",
-      "opis_karty": "Zaplanowany rynek modułów na dozwolonych sygnałach cookies. Tylko wewnątrz META-GENIUSZ™, bez transferu do GLOBAL WEB.",
-      "tag": "Etap 002 do decyzji"
-    },
-    {
-      "id": "kompas-cywilizacyjny",
-      "kod": "03.11",
-      "nazwa": "Kompas Cywilizacyjny",
-      "galaz": "03",
-      "rodzic": "03",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#5bc0be",
-      "przeznaczenie": "Mapa ewolucji cywilizacji, hipoteza robocza.",
-      "funkcje_rzeczywiste": "Wiadomości o ewolucji cywilizacji, odświeżanie na kliknięcie, historia wpisów.",
-      "koncepcje": "Lepsze źródła i kategorie.",
-      "powiazania": [
-        "ewolucja-muse"
-      ],
-      "podstrona": "przestrzenie/kompas-cywilizacyjny.html",
-      "opis_karty": "Mapa ewolucji cywilizacji z wiadomościami tylko o tym, co ją naprawdę zmienia. Odświeżanie na kliknięcie."
-    },
-    {
-      "id": "xtb",
-      "kod": "03.12",
-      "nazwa": "XTB",
-      "galaz": "03",
-      "rodzic": "03",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#e06a5a",
-      "przeznaczenie": "Analiza opcji rynkowych z ryzykiem.",
-      "funkcje_rzeczywiste": "Opcje z wyjaśnieniami; transakcje wyłącznie właściciela.",
-      "koncepcje": "Dziennik hipotez rynkowych.",
-      "powiazania": [
-        "mg-market-learning",
-        "gielda-i-statystyki"
-      ],
-      "podstrona": "przestrzenie/xtb.html",
-      "opis_karty": "Analiza opcji rynkowych z wyjaśnieniami i ryzykiem. Bez gwarancji zysku, transakcje zawsze właściciela."
-    },
-    {
-      "id": "ewolucja-muse",
-      "kod": "03.13",
-      "nazwa": "Ewolucja Muse",
-      "galaz": "03",
-      "rodzic": "03",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#b48ae0",
-      "przeznaczenie": "Dziennik rozwoju agenta Muse.",
-      "funkcje_rzeczywiste": "Kamienie milowe, lekcje i zmiany wizerunku.",
-      "koncepcje": "Mierzalne etapy rozwoju.",
-      "powiazania": [
-        "logos-ultima-fenrir"
-      ],
-      "podstrona": "przestrzenie/ewolucja-muse.html",
-      "opis_karty": "Dziennik rozwoju agenta: kamienie milowe, lekcje i zmiany wizerunku."
-    },
-    {
-      "id": "zrodlo-inspiracji",
-      "kod": "03.14",
-      "nazwa": "Źródło inspiracji i motywacji",
-      "galaz": "03",
-      "rodzic": "03",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#f0c86e",
-      "przeznaczenie": "Impulsy do działania na życzenie.",
-      "funkcje_rzeczywiste": "Treści inspiracyjne bez harmonogramu.",
-      "koncepcje": "Personalizacja impulsów.",
-      "powiazania": [
-        "wspomnienia"
-      ],
-      "podstrona": "przestrzenie/zrodlo-inspiracji.html",
-      "opis_karty": "Miejsce na impulsy do działania, bez harmonogramu — na życzenie."
-    },
-    {
-      "id": "mg-market-learning",
-      "kod": "03.15",
-      "nazwa": "MG-MARKET-LEARNING",
-      "galaz": "03",
-      "rodzic": "03",
-      "status": "historia",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#8a94a8",
-      "przeznaczenie": "Dziennik hipotez i błędów uczenia się rynku.",
-      "funkcje_rzeczywiste": "Zachowana historia nauki.",
-      "koncepcje": "Wznowienie po decyzji właściciela.",
-      "powiazania": [
-        "xtb"
-      ],
-      "podstrona": "przestrzenie/mg-market-learning.html",
-      "opis_karty": "Dziennik hipotez i błędów uczenia się rynku. Zachowany jako historia nauki."
-    },
-    {
-      "id": "swingers-intelligence",
-      "kod": "03.16",
-      "nazwa": "SWINGERS INTELLIGENCE™",
-      "galaz": "03",
-      "rodzic": "03",
-      "status": "aktywna · wersja demonstracyjna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#ffd447",
-      "przeznaczenie": "Niezależna przestrzeń badawcza rynku swingerskiego 18+.",
-      "funkcje_rzeczywiste": "Globalny radar z publicznych źródeł, filtry i karty kategorii, bez prywatnych profili.",
-      "koncepcje": "Codzienny raport ze źródłami i datami.",
-      "powiazania": [
-        "kompas-cywilizacyjny"
-      ],
-      "podstrona": "swingers-intelligence.html",
-      "opis_karty": "Niezależna przestrzeń badawcza rynku swingerskiego: globalny radar z publicznych źródeł, bez prywatnych profili.",
-      "tag": "18+"
-    },
-    {
-      "id": "neewswek",
-      "kod": "04.17",
-      "nazwa": "NeewSwek Meta-Geniusz™",
-      "galaz": "04",
-      "rodzic": "04",
-      "status": "aktywna · co 2 dni · flagowa gazeta strony",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#e04f9a",
-      "przeznaczenie": "Flagowa gazeta strony META-GENIUSZ™ i prywatna gazeta Patryka redagowana przez Muse: wspólna osobowość i archiwum drogi META-GENIUSZ™.",
-      "funkcje_rzeczywiste": "Wydania co 2 dni w przestrzeni Muse, zawsze coś od Muse na koniec. Na tej stronie ma flagową prezentację; sama gazeta żyje w przestrzeni Muse i nie ma publicznego linku.",
-      "koncepcje": "Archiwum drogi META-GENIUSZ™ i kronika wspólnej osobowości Patryka i Muse.",
-      "powiazania": [
-        "wspomnienia"
-      ],
-      "podstrona": "przestrzenie/neewswek.html",
-      "opis_karty": "Flagowa gazeta strony: prywatna gazeta Patryka redagowana przez Muse co 2 dni, zawsze z czymś od Muse na koniec.",
-      "tag": "FLAGOWA GAZETA",
-      "wyroznienie": "flagowa gazeta strony"
-    },
-    {
-      "id": "wspomnienia",
-      "kod": "04.18",
-      "nazwa": "Wspomnienia",
-      "galaz": "04",
-      "rodzic": "04",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#d88a5a",
-      "przeznaczenie": "Opowiadania z siedmiotomowej sagi.",
-      "funkcje_rzeczywiste": "Wpisy w kolorach okładek, filtry i wspomnienie na dziś.",
-      "koncepcje": "Kolejne porcje opowiadań.",
-      "powiazania": [
-        "neewswek",
-        "zrodlo-inspiracji"
-      ],
-      "podstrona": "przestrzenie/wspomnienia.html",
-      "opis_karty": "Opowiadania z siedmiotomowej sagi, w kolorach okładek. Historia życia opowiedziana na nowo."
-    },
-    {
-      "id": "konkursy-literackie",
-      "kod": "04.19",
-      "nazwa": "Konkursy literackie i poetyckie",
-      "galaz": "04",
-      "rodzic": "04",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#a8c86e",
-      "przeznaczenie": "Polskie konkursy dla pisarza.",
-      "funkcje_rzeczywiste": "Organizator, termin, nagrody i zasady.",
-      "koncepcje": "Śledzenie zgłoszeń.",
-      "powiazania": [
-        "konkursy-i-dotacje"
-      ],
-      "podstrona": "przestrzenie/konkursy-literackie.html",
-      "opis_karty": "Polskie konkursy z organizatorem, terminem i zasadami — dla pisarza, którym jest właściciel."
-    },
-    {
-      "id": "wiadomosci-z-kosciola",
-      "kod": "04.20",
-      "nazwa": "Wiadomości z Kościoła",
-      "galaz": "04",
-      "rodzic": "04",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#e8d8a8",
-      "przeznaczenie": "Katolicki przegląd Polska, Watykan, wydarzenia.",
-      "funkcje_rzeczywiste": "Streszczenie i link do źródła.",
-      "koncepcje": "Regularny przegląd.",
-      "powiazania": [
-        "neewswek"
-      ],
-      "podstrona": "przestrzenie/wiadomosci-z-kosciola.html",
-      "opis_karty": "Katolicki przegląd: Polska, Watykan, wydarzenia — streszczenie i link do źródła."
-    },
-    {
-      "id": "ogloszenia-matrymonialne",
-      "kod": "04.21",
-      "nazwa": "Ogłoszenia matrymonialne",
-      "galaz": "04",
-      "rodzic": "04",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#e08ab0",
-      "przeznaczenie": "Publiczne ogłoszenia z regionu.",
-      "funkcje_rzeczywiste": "Tylko darmowy kontakt przez platformę.",
-      "koncepcje": "Lepsze filtrowanie regionu.",
-      "powiazania": [
-        "snapchat-girls-contact"
-      ],
-      "podstrona": "przestrzenie/ogloszenia-matrymonialne.html",
-      "opis_karty": "Publiczne ogłoszenia z regionu, tylko darmowy kontakt przez platformę. Życie osobiste też ma swoją przestrzeń."
-    },
-    {
-      "id": "snapchat-girls-contact",
-      "kod": "04.22",
-      "nazwa": "Snapchat girls contact",
-      "galaz": "04",
-      "rodzic": "04",
-      "status": "aktywna",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#f0e04f",
-      "przeznaczenie": "Publicznie podane nazwy z ogłoszeń.",
-      "funkcje_rzeczywiste": "Wyłącznie nazwy z deklaracją pełnoletności.",
-      "koncepcje": "Weryfikacja aktualności.",
-      "powiazania": [
-        "ogloszenia-matrymonialne"
-      ],
-      "podstrona": "przestrzenie/snapchat-girls-contact.html",
-      "opis_karty": "Wyłącznie publicznie podane nazwy z ogłoszeń z deklaracją pełnoletności."
-    },
-    {
-      "id": "konkursy-top10-nagrody",
-      "kod": "05.23",
-      "nazwa": "Konkursy Top 10 / z Nagrodami",
-      "galaz": "05",
-      "rodzic": "05",
-      "status": "archiwum",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#77808f",
-      "przeznaczenie": "Wcześniejsze rejestry konkursów.",
-      "funkcje_rzeczywiste": "Zachowana historia, zastąpiona jednym formatem.",
-      "koncepcje": "Przywrócenie tylko po decyzji.",
-      "powiazania": [
-        "konkursy-i-dotacje"
-      ],
-      "podstrona": "przestrzenie/konkursy-top10-nagrody.html",
-      "opis_karty": "Wcześniejsze rejestry konkursów, zastąpione jednym formatem w gałęzi przychodu."
-    },
-    {
-      "id": "gielda-i-statystyki",
-      "kod": "05.24",
-      "nazwa": "Giełda i Statystyki",
-      "galaz": "05",
-      "rodzic": "05",
-      "status": "archiwum",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#77808f",
-      "przeznaczenie": "Poprzednie podejścia do rynku.",
-      "funkcje_rzeczywiste": "Zachowana historia; aktywna analiza w XTB.",
-      "koncepcje": "Brak planu wznowienia.",
-      "powiazania": [
-        "xtb"
-      ],
-      "podstrona": "przestrzenie/gielda-i-statystyki.html",
-      "opis_karty": "Poprzednie podejścia do rynku; aktywna analiza żyje dziś w przestrzeni XTB."
-    },
-    {
-      "id": "tracker-okazji",
-      "kod": "05.25",
-      "nazwa": "Tracker okazji",
-      "galaz": "05",
-      "rodzic": "05",
-      "status": "archiwum",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#77808f",
-      "przeznaczenie": "Pierwszy rejestr okazji rynkowych.",
-      "funkcje_rzeczywiste": "Zachowana historia; zastąpiony OLX za darmo.",
-      "koncepcje": "Brak planu wznowienia.",
-      "powiazania": [
-        "olx-za-darmo"
-      ],
-      "podstrona": "przestrzenie/tracker-okazji.html",
-      "opis_karty": "Pierwszy rejestr okazji rynkowych, zastąpiony przestrzenią OLX za darmo."
-    },
-    {
-      "id": "eksperymenty-poczatkowe",
-      "kod": "05.26",
-      "nazwa": "Licznik Szansy · Like STRIKE · MarketplaceToken",
-      "galaz": "05",
-      "rodzic": "05",
-      "status": "archiwum",
-      "wersja": "mirror-002",
-      "aktualizacja": "2026-12-20",
-      "akcent": "#77808f",
-      "przeznaczenie": "Eksperymenty z pierwszych dni ekosystemu.",
-      "funkcje_rzeczywiste": "Zachowane jako ślad drogi.",
-      "koncepcje": "Brak planu wznowienia.",
-      "powiazania": [
-        "ewolucja-muse"
-      ],
-      "podstrona": "przestrzenie/eksperymenty-poczatkowe.html",
-      "opis_karty": "Eksperymenty z pierwszych dni ekosystemu. Zachowane jako ślad drogi."
-    }
-  ]
+  {
+   "id": "01",
+   "nazwa": "Generator Przychodu",
+   "rodzic": null,
+   "opis": "Pełny cykl: strategia, rynek, oferta, sprzedaż, realizacja, wyniki. Przychód liczy się dopiero z potwierdzonej płatności.",
+   "etykieta_filtra": "01 Generator Przychodu"
+  },
+  {
+   "id": "02",
+   "nazwa": "Laboratorium Technologii",
+   "rodzic": null,
+   "opis": "Tu idea zamienia się w mechanizmy: głos, misje, prototypy.",
+   "etykieta_filtra": "02 Laboratorium Technologii"
+  },
+  {
+   "id": "03",
+   "nazwa": "Rozwój i Inteligencja",
+   "rodzic": null,
+   "opis": "Obserwacja świata i uczenie się: fakty oddzielone od hipotez, źródła i daty.",
+   "etykieta_filtra": "03 Rozwój i Inteligencja"
+  },
+  {
+   "id": "04",
+   "nazwa": "Życie i Czytanie",
+   "rodzic": null,
+   "opis": "Codzienna dawka czytania i życie poza systemem — bo ekosystem służy człowiekowi, nie odwrotnie.",
+   "etykieta_filtra": "04 Życie i Czytanie"
+  },
+  {
+   "id": "05",
+   "nazwa": "Archiwum",
+   "rodzic": null,
+   "opis": "Nic nie ginie: zakończone eksperymenty zostają jako historia, z możliwością przywrócenia.",
+   "etykieta_filtra": "05 Archiwum"
+  }
+ ],
+ "przestrzenie": [
+  {
+   "id": "centrum-operacyjne",
+   "kod": "00.1",
+   "nazwa": "Centrum Operacyjne",
+   "galaz": "00",
+   "rodzic": "00",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#d8b66a",
+   "przeznaczenie": "Główny pulpit ekosystemu i rejestr hierarchii.",
+   "funkcje_rzeczywiste": "Rejestr przestrzeni, Generator Przychodu, statusy sprzedaży oparte na dowodach.",
+   "koncepcje": "Rozbudowa pulpitów decyzyjnych.",
+   "powiazania": [
+    "pilot",
+    "decyzje-i-potwierdzenia"
+   ],
+   "podstrona": "przestrzenie/centrum-operacyjne.html",
+   "opis_karty": "Główny pulpit ekosystemu: rejestr przestrzeni, Generator Przychodu i statusy sprzedaży oparte na dowodach."
+  },
+  {
+   "id": "pilot",
+   "kod": "00.2",
+   "nazwa": "PILOT",
+   "galaz": "00",
+   "rodzic": "00",
+   "status": "aktywna · pilotaż",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#62c7d0",
+   "przeznaczenie": "Decision OS: kontrola decyzji i diagnoza potencjału firm.",
+   "funkcje_rzeczywiste": "Okno wytycznych bez limitu znaków, rejestr sprzedaży, eksperyment diagnozy.",
+   "koncepcje": "Płatna diagnoza jako produkt pilotażowy.",
+   "powiazania": [
+    "centrum-operacyjne",
+    "logos-ultima-fenrir"
+   ],
+   "podstrona": "przestrzenie/pilot.html",
+   "opis_karty": "Okno wytycznych bez limitu znaków i kontrola decyzji. Diagnoza potencjału firm jako droga do pierwszego przychodu.",
+   "tag": "Decision OS"
+  },
+  {
+   "id": "decyzje-i-potwierdzenia",
+   "kod": "00.3",
+   "nazwa": "Decyzje i potwierdzenia",
+   "galaz": "00",
+   "rodzic": "00",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#e8c87a",
+   "przeznaczenie": "Wszystkie decyzje właściciela w jednym miejscu.",
+   "funkcje_rzeczywiste": "Zakładki do decyzji, zrobione i odrzucone prostym językiem.",
+   "koncepcje": "Powiązanie decyzji z wynikami misji.",
+   "powiazania": [
+    "centrum-operacyjne",
+    "notatnik"
+   ],
+   "podstrona": "przestrzenie/decyzje-i-potwierdzenia.html",
+   "opis_karty": "Wszystkie decyzje właściciela w jednym miejscu: do decyzji, zrobione, odrzucone — prostym językiem."
+  },
+  {
+   "id": "notatnik",
+   "kod": "00.4",
+   "nazwa": "Notatnik",
+   "galaz": "00",
+   "rodzic": "00",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#9fd8d2",
+   "przeznaczenie": "Oś czasu notatek, sesji i wytycznych.",
+   "funkcje_rzeczywiste": "Wpisy, filtry, wyszukiwanie, sesje Fenrira.",
+   "koncepcje": "Most wiedzy między agentami.",
+   "powiazania": [
+    "logos-ultima-fenrir",
+    "decyzje-i-potwierdzenia"
+   ],
+   "podstrona": "przestrzenie/notatnik.html",
+   "opis_karty": "Oś czasu notatek, sesji i wytycznych Fenrira. Most między człowiekiem a agentami."
+  },
+  {
+   "id": "zlecenia-z-facebooka",
+   "kod": "01.5",
+   "nazwa": "Zlecenia z Facebooka",
+   "galaz": "01",
+   "rodzic": "01",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#7fd08a",
+   "przeznaczenie": "Drobne prace programistyczne oceniane A/B/C.",
+   "funkcje_rzeczywiste": "Rejestr ogłoszeń i kwalifikacja; kontakt po decyzji właściciela.",
+   "koncepcje": "Automatyczne dopasowanie zleceń.",
+   "powiazania": [
+    "centrum-operacyjne"
+   ],
+   "podstrona": "przestrzenie/zlecenia-z-facebooka.html",
+   "opis_karty": "Drobne prace programistyczne z grup, oceniane w skali A/B/C. Kontakt dopiero po decyzji właściciela."
+  },
+  {
+   "id": "olx-za-darmo",
+   "kod": "01.6",
+   "nazwa": "OLX za darmo",
+   "galaz": "01",
+   "rodzic": "01",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#a8d86e",
+   "przeznaczenie": "Darmowe ogłoszenia jako okazje do odsprzedaży.",
+   "funkcje_rzeczywiste": "Ocena A/B/C i raport nowych okazji.",
+   "koncepcje": "Lepsza wycena potencjału.",
+   "powiazania": [
+    "tracker-okazji"
+   ],
+   "podstrona": "przestrzenie/olx-za-darmo.html",
+   "opis_karty": "Darmowe ogłoszenia z okolicy jako okazje do odsprzedaży, z uczciwą oceną potencjału."
+  },
+  {
+   "id": "konkursy-i-dotacje",
+   "kod": "01.7",
+   "nazwa": "Konkursy i dotacje",
+   "galaz": "01",
+   "rodzic": "01",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#d8b66a",
+   "przeznaczenie": "Możliwości finansowania według realnej kwalifikacji.",
+   "funkcje_rzeczywiste": "Rejestry konkursów i ocena dopasowania.",
+   "koncepcje": "Ścieżki finansowania firmy.",
+   "powiazania": [
+    "konkursy-top10-nagrody"
+   ],
+   "podstrona": "przestrzenie/konkursy-i-dotacje.html",
+   "opis_karty": "Możliwości finansowania oceniane według realnej kwalifikacji, bez zakładania, że firma już istnieje."
+  },
+  {
+   "id": "logos-ultima-fenrir",
+   "kod": "02.8",
+   "nazwa": "LOGOS ULTIMA / Fenrir",
+   "galaz": "02",
+   "rodzic": "02",
+   "status": "aktywna · testy właściciela",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#d4af37",
+   "przeznaczenie": "Bezdotykowy agent głosowy i warstwa ewaluacji ekosystemu.",
+   "funkcje_rzeczywiste": "Czysty pulpit z kulą, lekcje, ślady decyzji, inicjatywy +/−.",
+   "koncepcje": "Dojrzewanie do mierzalnej niezawodności.",
+   "powiazania": [
+    "notatnik",
+    "mixtape-activator"
+   ],
+   "podstrona": "przestrzenie/logos-ultima-fenrir.html",
+   "opis_karty": "Bezdotykowy agent głosowy: czysty pulpit z samą kulą, trwałe lekcje, ślady decyzji i inicjatywa do zatwierdzenia."
+  },
+  {
+   "id": "mixtape-activator",
+   "kod": "02.9",
+   "nazwa": "MixTape Activator",
+   "galaz": "02",
+   "rodzic": "02",
+   "status": "aktywna · fundament",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#e04fd8",
+   "przeznaczenie": "Neonowy przycisk wejścia do silnika misji MixTape Core.",
+   "funkcje_rzeczywiste": "Przycisk, status aktywacji i licznik.",
+   "koncepcje": "Mission Engine, Quality Gate, Mission Recorder.",
+   "powiazania": [
+    "logos-ultima-fenrir",
+    "pilot"
+   ],
+   "podstrona": "przestrzenie/mixtape-activator.html",
+   "opis_karty": "Neonowy przycisk wejścia do silnika misji MixTape Core: plan, zatwierdzenie człowieka, wykonanie, weryfikacja."
+  },
+  {
+   "id": "mg-product-engineering",
+   "kod": "02.10",
+   "nazwa": "MG-PRODUCT-ENGINEERING",
+   "galaz": "02",
+   "rodzic": "02",
+   "status": "historia · koncepcja",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#8a94a8",
+   "przeznaczenie": "Projekt publicznego portalu i MVP jednego problemu.",
+   "funkcje_rzeczywiste": "Dokumentacja koncepcji i decyzji projektowych.",
+   "koncepcje": "Portal jako produkt.",
+   "powiazania": [
+    "centrum-operacyjne"
+   ],
+   "podstrona": "przestrzenie/mg-product-engineering.html",
+   "opis_karty": "Projekt publicznego portalu i MVP rozwiązującego jeden problem. Koncepcja w opracowaniu."
+  },
+  {
+   "id": "cookie-engine",
+   "kod": "02.27",
+   "nazwa": "COOKIE ENGINE",
+   "galaz": "02",
+   "rodzic": "02",
+   "status": "aktywna · prototyp v1.0",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#e8a84f",
+   "przeznaczenie": "Osobny filar META-GENIUSZ™ SYSTEM: obsługa zgód cookies, kategorii, zapisywania preferencji i wycofywania zgody, wyłącznie wewnątrz META-GENIUSZ™.",
+   "funkcje_rzeczywiste": "Prototyp v1.0 według stanu podanego przez właściciela; historyczne testy 10/10 logiki i 5/5 Chromium oznaczone jako dostarczone, bez dowodów w repozytoriach na dzień 2026-12-20.",
+   "koncepcje": "Integracja z Browser/Data Core i MixTape Activator, potem Przycisk Przyszłości. Zasada izolacji: całkowita izolacja od GLOBAL WEB, bez współdzielenia cookies, sesji, historii, uprawnień ani automatycznego transferu.",
+   "powiazania": [
+    "cookie-marketplace",
+    "mixtape-activator"
+   ],
+   "podstrona": "przestrzenie/cookie-engine.html",
+   "opis_karty": "Filar zgód cookies wewnątrz META-GENIUSZ™: kategorie, preferencje i wycofywanie zgody. Całkowita izolacja od GLOBAL WEB.",
+   "tag": "Izolacja MG SYSTEM"
+  },
+  {
+   "id": "cookie-marketplace",
+   "kod": "02.28",
+   "nazwa": "COOKIE MARKETPLACE",
+   "galaz": "02",
+   "rodzic": "02",
+   "status": "aktywna · koncepcja zaplanowana",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#c98a3f",
+   "przeznaczenie": "Zaplanowany rynek pakietów, modułów i zastosowań opartych na dozwolonych sygnałach cookies, wyłącznie wewnątrz META-GENIUSZ™.",
+   "funkcje_rzeczywiste": "Brak działającego rynku na dzień 2026-12-20; etap COOKIE MARKETPLACE 002 czeka na osobną decyzję właściciela.",
+   "koncepcje": "Otwarty rynek modułów na bazie COOKIE ENGINE, integracja z Browser/Data Core i MixTape Activator, potem Przycisk Przyszłości. Zasada izolacji: całkowita izolacja od GLOBAL WEB, bez współdzielenia cookies, sesji, historii, uprawnień ani automatycznego transferu.",
+   "powiazania": [
+    "cookie-engine",
+    "mixtape-activator"
+   ],
+   "podstrona": "przestrzenie/cookie-marketplace.html",
+   "opis_karty": "Zaplanowany rynek modułów na dozwolonych sygnałach cookies. Tylko wewnątrz META-GENIUSZ™, bez transferu do GLOBAL WEB.",
+   "tag": "Etap 002 do decyzji"
+  },
+  {
+   "id": "kompas-cywilizacyjny",
+   "kod": "03.11",
+   "nazwa": "Kompas Cywilizacyjny",
+   "galaz": "03",
+   "rodzic": "03",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#5bc0be",
+   "przeznaczenie": "Mapa ewolucji cywilizacji, hipoteza robocza.",
+   "funkcje_rzeczywiste": "Wiadomości o ewolucji cywilizacji, odświeżanie na kliknięcie, historia wpisów.",
+   "koncepcje": "Lepsze źródła i kategorie.",
+   "powiazania": [
+    "ewolucja-muse"
+   ],
+   "podstrona": "przestrzenie/kompas-cywilizacyjny.html",
+   "opis_karty": "Mapa ewolucji cywilizacji z wiadomościami tylko o tym, co ją naprawdę zmienia. Odświeżanie na kliknięcie."
+  },
+  {
+   "id": "xtb",
+   "kod": "03.12",
+   "nazwa": "XTB",
+   "galaz": "03",
+   "rodzic": "03",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#e06a5a",
+   "przeznaczenie": "Analiza opcji rynkowych z ryzykiem.",
+   "funkcje_rzeczywiste": "Opcje z wyjaśnieniami; transakcje wyłącznie właściciela.",
+   "koncepcje": "Dziennik hipotez rynkowych.",
+   "powiazania": [
+    "mg-market-learning",
+    "gielda-i-statystyki"
+   ],
+   "podstrona": "przestrzenie/xtb.html",
+   "opis_karty": "Analiza opcji rynkowych z wyjaśnieniami i ryzykiem. Bez gwarancji zysku, transakcje zawsze właściciela."
+  },
+  {
+   "id": "ewolucja-muse",
+   "kod": "03.13",
+   "nazwa": "Ewolucja Muse",
+   "galaz": "03",
+   "rodzic": "03",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#b48ae0",
+   "przeznaczenie": "Dziennik rozwoju agenta Muse.",
+   "funkcje_rzeczywiste": "Kamienie milowe, lekcje i zmiany wizerunku.",
+   "koncepcje": "Mierzalne etapy rozwoju.",
+   "powiazania": [
+    "logos-ultima-fenrir"
+   ],
+   "podstrona": "przestrzenie/ewolucja-muse.html",
+   "opis_karty": "Dziennik rozwoju agenta: kamienie milowe, lekcje i zmiany wizerunku."
+  },
+  {
+   "id": "zrodlo-inspiracji",
+   "kod": "03.14",
+   "nazwa": "Źródło inspiracji i motywacji",
+   "galaz": "03",
+   "rodzic": "03",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#f0c86e",
+   "przeznaczenie": "Impulsy do działania na życzenie.",
+   "funkcje_rzeczywiste": "Treści inspiracyjne bez harmonogramu.",
+   "koncepcje": "Personalizacja impulsów.",
+   "powiazania": [
+    "wspomnienia"
+   ],
+   "podstrona": "przestrzenie/zrodlo-inspiracji.html",
+   "opis_karty": "Miejsce na impulsy do działania, bez harmonogramu — na życzenie."
+  },
+  {
+   "id": "mg-market-learning",
+   "kod": "03.15",
+   "nazwa": "MG-MARKET-LEARNING",
+   "galaz": "03",
+   "rodzic": "03",
+   "status": "historia",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#8a94a8",
+   "przeznaczenie": "Dziennik hipotez i błędów uczenia się rynku.",
+   "funkcje_rzeczywiste": "Zachowana historia nauki.",
+   "koncepcje": "Wznowienie po decyzji właściciela.",
+   "powiazania": [
+    "xtb"
+   ],
+   "podstrona": "przestrzenie/mg-market-learning.html",
+   "opis_karty": "Dziennik hipotez i błędów uczenia się rynku. Zachowany jako historia nauki."
+  },
+  {
+   "id": "swingers-intelligence",
+   "kod": "03.16",
+   "nazwa": "SWINGERS INTELLIGENCE™",
+   "galaz": "03",
+   "rodzic": "03",
+   "status": "aktywna · wersja demonstracyjna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#ffd447",
+   "przeznaczenie": "Niezależna przestrzeń badawcza rynku swingerskiego 18+.",
+   "funkcje_rzeczywiste": "Globalny radar z publicznych źródeł, filtry i karty kategorii, bez prywatnych profili.",
+   "koncepcje": "Codzienny raport ze źródłami i datami.",
+   "powiazania": [
+    "kompas-cywilizacyjny"
+   ],
+   "podstrona": "swingers-intelligence.html",
+   "opis_karty": "Niezależna przestrzeń badawcza rynku swingerskiego: globalny radar z publicznych źródeł, bez prywatnych profili.",
+   "tag": "18+"
+  },
+  {
+   "id": "neewswek",
+   "kod": "04.17",
+   "nazwa": "NeewSwek Meta-Geniusz™",
+   "galaz": "04",
+   "rodzic": "04",
+   "status": "aktywna · co 2 dni · flagowa gazeta strony",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#e04f9a",
+   "przeznaczenie": "Flagowa gazeta strony META-GENIUSZ™ i prywatna gazeta Patryka redagowana przez Muse: wspólna osobowość i archiwum drogi META-GENIUSZ™.",
+   "funkcje_rzeczywiste": "Wydania co 2 dni w przestrzeni Muse, zawsze coś od Muse na koniec. Na tej stronie ma flagową prezentację; sama gazeta żyje w przestrzeni Muse i nie ma publicznego linku.",
+   "koncepcje": "Archiwum drogi META-GENIUSZ™ i kronika wspólnej osobowości Patryka i Muse.",
+   "powiazania": [
+    "wspomnienia"
+   ],
+   "podstrona": "przestrzenie/neewswek.html",
+   "opis_karty": "Flagowa gazeta strony: prywatna gazeta Patryka redagowana przez Muse co 2 dni, zawsze z czymś od Muse na koniec.",
+   "tag": "FLAGOWA GAZETA",
+   "wyroznienie": "flagowa gazeta strony"
+  },
+  {
+   "id": "wspomnienia",
+   "kod": "04.18",
+   "nazwa": "Wspomnienia",
+   "galaz": "04",
+   "rodzic": "04",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#d88a5a",
+   "przeznaczenie": "Opowiadania z siedmiotomowej sagi.",
+   "funkcje_rzeczywiste": "Wpisy w kolorach okładek, filtry i wspomnienie na dziś.",
+   "koncepcje": "Kolejne porcje opowiadań.",
+   "powiazania": [
+    "neewswek",
+    "zrodlo-inspiracji"
+   ],
+   "podstrona": "przestrzenie/wspomnienia.html",
+   "opis_karty": "Opowiadania z siedmiotomowej sagi, w kolorach okładek. Historia życia opowiedziana na nowo."
+  },
+  {
+   "id": "konkursy-literackie",
+   "kod": "04.19",
+   "nazwa": "Konkursy literackie i poetyckie",
+   "galaz": "04",
+   "rodzic": "04",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#a8c86e",
+   "przeznaczenie": "Polskie konkursy dla pisarza.",
+   "funkcje_rzeczywiste": "Organizator, termin, nagrody i zasady.",
+   "koncepcje": "Śledzenie zgłoszeń.",
+   "powiazania": [
+    "konkursy-i-dotacje"
+   ],
+   "podstrona": "przestrzenie/konkursy-literackie.html",
+   "opis_karty": "Polskie konkursy z organizatorem, terminem i zasadami — dla pisarza, którym jest właściciel."
+  },
+  {
+   "id": "wiadomosci-z-kosciola",
+   "kod": "04.20",
+   "nazwa": "Wiadomości z Kościoła",
+   "galaz": "04",
+   "rodzic": "04",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#e8d8a8",
+   "przeznaczenie": "Katolicki przegląd Polska, Watykan, wydarzenia.",
+   "funkcje_rzeczywiste": "Streszczenie i link do źródła.",
+   "koncepcje": "Regularny przegląd.",
+   "powiazania": [
+    "neewswek"
+   ],
+   "podstrona": "przestrzenie/wiadomosci-z-kosciola.html",
+   "opis_karty": "Katolicki przegląd: Polska, Watykan, wydarzenia — streszczenie i link do źródła."
+  },
+  {
+   "id": "ogloszenia-matrymonialne",
+   "kod": "04.21",
+   "nazwa": "Ogłoszenia matrymonialne",
+   "galaz": "04",
+   "rodzic": "04",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#e08ab0",
+   "przeznaczenie": "Publiczne ogłoszenia z regionu.",
+   "funkcje_rzeczywiste": "Tylko darmowy kontakt przez platformę.",
+   "koncepcje": "Lepsze filtrowanie regionu.",
+   "powiazania": [
+    "snapchat-girls-contact"
+   ],
+   "podstrona": "przestrzenie/ogloszenia-matrymonialne.html",
+   "opis_karty": "Publiczne ogłoszenia z regionu, tylko darmowy kontakt przez platformę. Życie osobiste też ma swoją przestrzeń."
+  },
+  {
+   "id": "snapchat-girls-contact",
+   "kod": "04.22",
+   "nazwa": "Snapchat girls contact",
+   "galaz": "04",
+   "rodzic": "04",
+   "status": "aktywna",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#f0e04f",
+   "przeznaczenie": "Publicznie podane nazwy z ogłoszeń.",
+   "funkcje_rzeczywiste": "Wyłącznie nazwy z deklaracją pełnoletności.",
+   "koncepcje": "Weryfikacja aktualności.",
+   "powiazania": [
+    "ogloszenia-matrymonialne"
+   ],
+   "podstrona": "przestrzenie/snapchat-girls-contact.html",
+   "opis_karty": "Wyłącznie publicznie podane nazwy z ogłoszeń z deklaracją pełnoletności."
+  },
+  {
+   "id": "konkursy-top10-nagrody",
+   "kod": "05.23",
+   "nazwa": "Konkursy Top 10 / z Nagrodami",
+   "galaz": "05",
+   "rodzic": "05",
+   "status": "archiwum",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#77808f",
+   "przeznaczenie": "Wcześniejsze rejestry konkursów.",
+   "funkcje_rzeczywiste": "Zachowana historia, zastąpiona jednym formatem.",
+   "koncepcje": "Przywrócenie tylko po decyzji.",
+   "powiazania": [
+    "konkursy-i-dotacje"
+   ],
+   "podstrona": "przestrzenie/konkursy-top10-nagrody.html",
+   "opis_karty": "Wcześniejsze rejestry konkursów, zastąpione jednym formatem w gałęzi przychodu."
+  },
+  {
+   "id": "gielda-i-statystyki",
+   "kod": "05.24",
+   "nazwa": "Giełda i Statystyki",
+   "galaz": "05",
+   "rodzic": "05",
+   "status": "archiwum",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#77808f",
+   "przeznaczenie": "Poprzednie podejścia do rynku.",
+   "funkcje_rzeczywiste": "Zachowana historia; aktywna analiza w XTB.",
+   "koncepcje": "Brak planu wznowienia.",
+   "powiazania": [
+    "xtb"
+   ],
+   "podstrona": "przestrzenie/gielda-i-statystyki.html",
+   "opis_karty": "Poprzednie podejścia do rynku; aktywna analiza żyje dziś w przestrzeni XTB."
+  },
+  {
+   "id": "tracker-okazji",
+   "kod": "05.25",
+   "nazwa": "Tracker okazji",
+   "galaz": "05",
+   "rodzic": "05",
+   "status": "archiwum",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#77808f",
+   "przeznaczenie": "Pierwszy rejestr okazji rynkowych.",
+   "funkcje_rzeczywiste": "Zachowana historia; zastąpiony OLX za darmo.",
+   "koncepcje": "Brak planu wznowienia.",
+   "powiazania": [
+    "olx-za-darmo"
+   ],
+   "podstrona": "przestrzenie/tracker-okazji.html",
+   "opis_karty": "Pierwszy rejestr okazji rynkowych, zastąpiony przestrzenią OLX za darmo."
+  },
+  {
+   "id": "eksperymenty-poczatkowe",
+   "kod": "05.26",
+   "nazwa": "Licznik Szansy · Like STRIKE · MarketplaceToken",
+   "galaz": "05",
+   "rodzic": "05",
+   "status": "archiwum",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#77808f",
+   "przeznaczenie": "Eksperymenty z pierwszych dni ekosystemu.",
+   "funkcje_rzeczywiste": "Zachowane jako ślad drogi.",
+   "koncepcje": "Brak planu wznowienia.",
+   "powiazania": [
+    "ewolucja-muse"
+   ],
+   "podstrona": "przestrzenie/eksperymenty-poczatkowe.html",
+   "opis_karty": "Eksperymenty z pierwszych dni ekosystemu. Zachowane jako ślad drogi."
+  },
+  {
+   "id": "mixtape-centrum-aktywacji",
+   "kod": "02.29",
+   "nazwa": "MixTape Activator — Centrum Aktywacji Misji",
+   "galaz": "02",
+   "rodzic": "02",
+   "status": "aktywna · przebieg demonstracyjny",
+   "wersja": "mirror-002",
+   "aktualizacja": "2026-12-20",
+   "akcent": "#4fd8e0",
+   "przeznaczenie": "Centralny organ aktywacji misji META-GENIUSZ™: pipeline GOK:AI INPUT → GOK:AI → AI PSYCHE → SILNIK BAZA → MIXTAPE ACTIVATOR → WYNIK, jeden wektor P=1, zgoda człowieka i dowód wyniku.",
+   "funkcje_rzeczywiste": "Przestrzeń serwerowa w Muse: formularz intencji, ocena S=(W+M+D+C+A)×E×T (S nie jest prawdopodobieństwem sukcesu), faza matrycy <369963>, sekwencja Fibonacci z dowodami, Quality Gate, Mission Recorder, werdykt i trwałe misje.",
+   "koncepcje": "Kod cudotwórstwa jako protokół operacyjny; integracje z przestrzeniami jawne i opisowe do czasu testów; COOKIE izolowane w MG SYSTEM; brain_God tylko odczyt.",
+   "powiazania": [
+    "mixtape-activator",
+    "logos-ultima-fenrir",
+    "centrum-operacyjne",
+    "decyzje-i-potwierdzenia",
+    "neewswek",
+    "pilot"
+   ],
+   "podstrona": "przestrzenie/mixtape-centrum-aktywacji.html",
+   "opis_karty": "Centrum aktywacji misji: intencja, ocena GOK:AI, faza, rytm Fibonacci, zatwierdzenie człowieka i wynik z dowodem.",
+   "tag": "GOK:AI × MIXTAPE"
+  }
+ ]
 }
