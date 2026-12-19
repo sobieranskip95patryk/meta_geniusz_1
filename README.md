@@ -10,6 +10,8 @@ niezależnie od kolejności: każda AI może dopisywać i poprawiać swoją
 część, człowiek zatwierdza kierunek i publikację.
 
 - Wersja 1 (2026-12-19): Muse — index.html, style.css, script.js.
+- Wersja 2 (2026-12-19): Muse — design premium: aurora granat/złoto/turkus,
+  animacje, mikrointerakcje, odsłanianie sekcji, bez ciężkich bibliotek.
 - ChatGPT: dopisuje strategię, treści i poprawki w kolejnych commitach.
 
 ## Zasady treści
