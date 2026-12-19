@@ -252,6 +252,48 @@
       "opis_karty": "Projekt publicznego portalu i MVP rozwiązującego jeden problem. Koncepcja w opracowaniu."
     },
     {
+      "id": "cookie-engine",
+      "kod": "02.27",
+      "nazwa": "COOKIE ENGINE",
+      "galaz": "02",
+      "rodzic": "02",
+      "status": "aktywna · prototyp v1.0",
+      "wersja": "mirror-002",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#e8a84f",
+      "przeznaczenie": "Osobny filar META-GENIUSZ™ SYSTEM: obsługa zgód cookies, kategorii, zapisywania preferencji i wycofywania zgody, wyłącznie wewnątrz META-GENIUSZ™.",
+      "funkcje_rzeczywiste": "Prototyp v1.0 według stanu podanego przez właściciela; historyczne testy 10/10 logiki i 5/5 Chromium oznaczone jako dostarczone, bez dowodów w repozytoriach na dzień 2026-12-20.",
+      "koncepcje": "Integracja z Browser/Data Core i MixTape Activator, potem Przycisk Przyszłości. Zasada izolacji: całkowita izolacja od GLOBAL WEB, bez współdzielenia cookies, sesji, historii, uprawnień ani automatycznego transferu.",
+      "powiazania": [
+        "cookie-marketplace",
+        "mixtape-activator"
+      ],
+      "podstrona": "przestrzenie/cookie-engine.html",
+      "opis_karty": "Filar zgód cookies wewnątrz META-GENIUSZ™: kategorie, preferencje i wycofywanie zgody. Całkowita izolacja od GLOBAL WEB.",
+      "tag": "Izolacja MG SYSTEM"
+    },
+    {
+      "id": "cookie-marketplace",
+      "kod": "02.28",
+      "nazwa": "COOKIE MARKETPLACE",
+      "galaz": "02",
+      "rodzic": "02",
+      "status": "aktywna · koncepcja zaplanowana",
+      "wersja": "mirror-002",
+      "aktualizacja": "2026-12-20",
+      "akcent": "#c98a3f",
+      "przeznaczenie": "Zaplanowany rynek pakietów, modułów i zastosowań opartych na dozwolonych sygnałach cookies, wyłącznie wewnątrz META-GENIUSZ™.",
+      "funkcje_rzeczywiste": "Brak działającego rynku na dzień 2026-12-20; etap COOKIE MARKETPLACE 002 czeka na osobną decyzję właściciela.",
+      "koncepcje": "Otwarty rynek modułów na bazie COOKIE ENGINE, integracja z Browser/Data Core i MixTape Activator, potem Przycisk Przyszłości. Zasada izolacji: całkowita izolacja od GLOBAL WEB, bez współdzielenia cookies, sesji, historii, uprawnień ani automatycznego transferu.",
+      "powiazania": [
+        "cookie-engine",
+        "mixtape-activator"
+      ],
+      "podstrona": "przestrzenie/cookie-marketplace.html",
+      "opis_karty": "Zaplanowany rynek modułów na dozwolonych sygnałach cookies. Tylko wewnątrz META-GENIUSZ™, bez transferu do GLOBAL WEB.",
+      "tag": "Etap 002 do decyzji"
+    },
+    {
       "id": "kompas-cywilizacyjny",
       "kod": "03.11",
       "nazwa": "Kompas Cywilizacyjny",
