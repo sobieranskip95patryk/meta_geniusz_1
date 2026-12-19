@@ -76,6 +76,9 @@ def waliduj(dane, root=ROOT):
         blad("zduplikowane podstrony")
 
     znane = set(idy)
+    flagowe = [p.get("id") for p in przestrzenie if p.get("wyroznienie")]
+    if len(flagowe) > 1:
+        blad(f"więcej niż jedna przestrzeń flagowa: {flagowe}")
     for p in przestrzenie:
         pid = p.get("id", "?")
         for pole in POLA_PRZESTRZENI:
@@ -105,6 +108,8 @@ def waliduj(dane, root=ROOT):
                 blad(f"{pid}: brak własnej podstrony {pod}")
         elif not pod.startswith("przestrzenie/"):
             blad(f"{pid}: podstrona poza katalogiem przestrzenie/: {pod}")
+        if "wyroznienie" in p and not (isinstance(p["wyroznienie"], str) and p["wyroznienie"].strip()):
+            blad(f"{pid}: pole wyroznienie musi być niepustym tekstem")
         for powiazanie in p.get("powiazania") or []:
             if powiazanie not in znane:
                 blad(f"{pid}: powiązanie do nieznanej przestrzeni {powiazanie!r}")

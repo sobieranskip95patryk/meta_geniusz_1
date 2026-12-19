@@ -46,8 +46,9 @@ def generuj_mape(dane):
             if p["galaz"] != g["id"]:
                 continue
             tag = f' <span class="tag">{esc(p["tag"])}</span>' if p.get("tag") else ""
+            klasa = "space space-flagship" if p.get("wyroznienie") else "space"
             linie.append(
-                f'    <article class="space" data-branch="{p["galaz"]}" data-space-id="{p["id"]}">'
+                f'    <article class="{klasa}" data-branch="{p["galaz"]}" data-space-id="{p["id"]}">'
                 f'<h4>{esc(p["nazwa"])}{tag}</h4><p>{esc(p["opis_karty"])}</p>'
                 f'<span class="st {klasa_statusu(p["status"])}">{esc(p["status"])}</span>'
                 f'<p><a href="{esc(p["podstrona"])}">Zobacz odwzorowanie →</a></p></article>'
@@ -75,6 +76,8 @@ def generuj_podstrone(dane, p):
     by_id = {x["id"]: x for x in dane["przestrzenie"]}
     g = galezie[p["galaz"]]
     powiazania = "".join(link_powiazania(by_id[i]) for i in p["powiazania"])
+    baner = (f'<p class="eyebrow">★ WYRÓŻNIENIE: {esc(p["wyroznienie"]).upper()}</p>'
+             if p.get("wyroznienie") else "")
     return f"""<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(p['nazwa'])} | META-GENIUSZ™ SPACE MIRROR</title><meta name="description" content="{esc(p['przeznaczenie'])}">
 <link rel="stylesheet" href="../style.css"><style>:root{{--accent:{p['akcent']}}}
@@ -86,7 +89,7 @@ def generuj_podstrone(dane, p):
 .rel a{{display:inline-block;margin:4px 6px 4px 0;padding:8px 12px;border:1px solid var(--accent);border-radius:999px}}
 .back{{color:var(--accent);font-weight:800}}</style></head><body><main class="mirror" data-space-id="{p['id']}">
 <a class="back" href="../index.html#przestrzenie">← Mapa przestrzeni</a>
-<p class="eyebrow">SPACE MIRROR {esc(dane['wersja'])} · GAŁĄŹ {p['galaz']} · {esc(g['nazwa'])}</p><h1>{esc(p['nazwa'])}</h1><p class="lead">{esc(p['przeznaczenie'])}</p>
+{baner}<p class="eyebrow">SPACE MIRROR {esc(dane['wersja'])} · GAŁĄŹ {p['galaz']} · {esc(g['nazwa'])}</p><h1>{esc(p['nazwa'])}</h1><p class="lead">{esc(p['przeznaczenie'])}</p>
 <div class="meta-grid"><div><span>IDENTYFIKATOR</span>{p['id']} · {p['kod']}</div><div><span>RODZIC</span>{p['galaz']} · {esc(g['nazwa'])}</div>
 <div><span>STATUS</span>{esc(p['status'])}</div><div><span>WERSJA / AKTUALIZACJA</span>{esc(p['wersja'])} · {esc(p['aktualizacja'])}</div></div>
 <section class="panel"><h2>Co działa naprawdę</h2><p>{esc(p['funkcje_rzeczywiste'])}</p></section>

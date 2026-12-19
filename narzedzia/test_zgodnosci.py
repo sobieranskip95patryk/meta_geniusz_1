@@ -22,7 +22,7 @@ def main():
 
     index = (ROOT / "index.html").read_text(encoding="utf-8")
     karty = re.findall(
-        r'<article class="space" data-branch="(\d\d)" data-space-id="([^"]+)">'
+        r'<article class="space[^"]*" data-branch="(\d\d)" data-space-id="([^"]+)">'
         r'<h4>(.*?)</h4><p>(.*?)</p><span class="st [^"]*">([^<]*)</span>'
         r'<p><a href="([^"]*)">', index)
     if len(karty) != len(dane["przestrzenie"]):
@@ -62,6 +62,12 @@ def main():
                 bledy.append(f"{p['id']}: podstrona nie zawiera pola {nazwa} z rejestru")
         if f'data-space-id="{p["id"]}"' not in tekst:
             bledy.append(f"{p['id']}: podstrona bez data-space-id")
+        if p.get("wyroznienie") and html.escape(p["wyroznienie"]).upper() not in tekst:
+            bledy.append(f"{p['id']}: podstrona bez wyróżnienia z rejestru")
+    for p in dane["przestrzenie"]:
+        if p.get("wyroznienie") and f'data-space-id="{p["id"]}"' in index \
+                and "space-flagship" not in index:
+            bledy.append(f"{p['id']}: karta flagowej przestrzeni bez klasy space-flagship")
 
     if bledy:
         print("TEST ZGODNOŚCI NIEUDANY:")

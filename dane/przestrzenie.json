@@ -412,21 +412,23 @@
     {
       "id": "neewswek",
       "kod": "04.17",
-      "nazwa": "NeewSwek",
+      "nazwa": "NeewSwek Meta-Geniusz™",
       "galaz": "04",
       "rodzic": "04",
-      "status": "aktywna · co 2 dni",
+      "status": "aktywna · co 2 dni · flagowa gazeta strony",
       "wersja": "mirror-002",
       "aktualizacja": "2026-12-20",
       "akcent": "#e04f9a",
-      "przeznaczenie": "Prywatna gazeta właściciela redagowana przez Muse.",
-      "funkcje_rzeczywiste": "Wydania co 2 dni, zawsze coś od Muse na koniec.",
-      "koncepcje": "Archiwum drogi META-GENIUSZ™.",
+      "przeznaczenie": "Flagowa gazeta strony META-GENIUSZ™ i prywatna gazeta Patryka redagowana przez Muse: wspólna osobowość i archiwum drogi META-GENIUSZ™.",
+      "funkcje_rzeczywiste": "Wydania co 2 dni w przestrzeni Muse, zawsze coś od Muse na koniec. Na tej stronie ma flagową prezentację; sama gazeta żyje w przestrzeni Muse i nie ma publicznego linku.",
+      "koncepcje": "Archiwum drogi META-GENIUSZ™ i kronika wspólnej osobowości Patryka i Muse.",
       "powiazania": [
         "wspomnienia"
       ],
       "podstrona": "przestrzenie/neewswek.html",
-      "opis_karty": "Prywatna gazeta właściciela redagowana przez Muse, zawsze z czymś od Muse na koniec."
+      "opis_karty": "Flagowa gazeta strony: prywatna gazeta Patryka redagowana przez Muse co 2 dni, zawsze z czymś od Muse na koniec.",
+      "tag": "FLAGOWA GAZETA",
+      "wyroznienie": "flagowa gazeta strony"
     },
     {
       "id": "wspomnienia",

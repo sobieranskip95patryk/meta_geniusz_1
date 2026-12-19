@@ -39,3 +39,7 @@ Adres: https://sobieranskip95patryk.github.io/meta_geniusz_1/
   walidator narzedzia/waliduj.py (błędny rejestr blokuje generowanie),
   test zgodności narzedzia/test_zgodnosci.py. Zmiana wpisu w JSON +
   ponowne uruchomienie generatora aktualizuje mapę i podstronę.
+- Wersja 8 (2026-12-20): Muse — NeewSwek Meta-Geniusz™ flagową gazetą
+  strony: prestiżowa sekcja po hero, wyróżnienie w rejestrze
+  dane/przestrzenie.json (pole wyroznienie), karta flagowa w mapie.
+  Sama przestrzeń gazety w Muse nienaruszona.

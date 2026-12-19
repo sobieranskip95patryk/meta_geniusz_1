@@ -157,3 +157,24 @@ footer{border-top:1px solid var(--line);padding:2.2rem 1.25rem;text-align:center
 .st-history{color:var(--turq);border-color:rgba(98,199,208,.55);background:rgba(98,199,208,.08)}
 .st-archive{color:var(--muted);border-color:rgba(167,182,204,.45);background:rgba(167,182,204,.07)}
 .hidden-branch{display:none!important}
+
+/* NeewSwek — flagowa gazeta strony */
+.flagship{padding-top:3.2rem;padding-bottom:1rem}
+.flagship-frame{position:relative;border-radius:26px;padding:2.6rem 2.2rem;overflow:hidden;
+  background:linear-gradient(150deg,rgba(224,79,154,.14),rgba(13,20,38,.85) 45%,rgba(62,198,216,.12));
+  border:1px solid rgba(224,79,154,.5);
+  box-shadow:0 0 44px rgba(224,79,154,.22),0 24px 60px rgba(0,0,0,.55)}
+.flagship-frame::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(560px 240px at 88% 0%,rgba(227,192,120,.20),transparent 65%),
+             radial-gradient(520px 260px at 4% 100%,rgba(224,79,154,.20),transparent 65%)}
+.flagship-frame>*{position:relative}
+.flagship .chapter-no{color:#ff8ac2}
+.flagship-title{font-size:clamp(2.1rem,5.5vw,3.4rem);letter-spacing:-.02em}
+.flagship-title span{background:linear-gradient(92deg,#ff8ac2,var(--gold) 55%,var(--turq));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.flagship h2::after{background:linear-gradient(90deg,#e04f9a,var(--gold),var(--turq))}
+.flagship .rule strong{color:#ff8ac2}
+.space-flagship{border-color:rgba(224,79,154,.65);box-shadow:0 0 30px rgba(224,79,154,.20)}
+.space-flagship h4{color:#ffb3d9}
+.space-flagship .tag{color:#ff8ac2;border-color:rgba(224,79,154,.7)}
+@media (max-width:560px){.flagship-frame{padding:1.8rem 1.25rem}}
