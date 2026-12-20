@@ -56,15 +56,15 @@ h1{font-size:clamp(2.4rem,6.5vw,4.4rem);line-height:1.08;font-weight:850;letter-
 .btn-ghost:hover{background:rgba(98,199,208,.10);box-shadow:0 10px 28px rgba(62,198,216,.18)}
 .status-note{color:var(--muted);font-size:.92rem;margin-top:1.6rem}
 
-.section{max-width:1140px;margin:0 auto;padding:4rem 1.25rem}
+.section{max-width:1140px;margin:0 auto;padding:2.6rem 1.25rem}
 .section-alt{border-top:1px solid var(--line)}
 h2{font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-.01em;margin-bottom:.8rem}
 h2::after{content:"";display:block;width:72px;height:3px;margin-top:.7rem;border-radius:3px;
   background:linear-gradient(90deg,var(--gold),var(--turq))}
-.section-lead{color:var(--muted);max-width:47rem;margin-bottom:2.2rem;font-size:1.05rem}
+.section-lead{color:var(--muted);max-width:47rem;margin-bottom:1.4rem;font-size:1.05rem}
 
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:1.1rem}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:.85rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
   backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
   transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease;position:relative;overflow:hidden}
 .card::before{content:"";position:absolute;inset:0;opacity:0;transition:opacity .35s ease;pointer-events:none;
@@ -78,7 +78,7 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:.7rem;border
 .card p{color:var(--muted);font-size:.98rem}
 .card-status{margin-top:1.1rem;color:var(--gold)!important;font-size:.88rem;font-weight:650}
 
-.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:1.1rem}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:.85rem}
 .rule{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
   transition:transform .35s ease,border-color .35s ease}
 .rule:hover{transform:translateY(-4px);border-color:rgba(98,199,208,.5)}
@@ -104,14 +104,18 @@ footer{border-top:1px solid var(--line);padding:2.2rem 1.25rem;text-align:center
 }
 @media (max-width:560px){
   .hero-inner{padding:3rem 1.1rem 3.5rem}
-  .section{padding:3rem 1.1rem}
+  .section{padding:2rem 1.1rem}
+  .chapter{padding-top:2rem;padding-bottom:2rem}
+  .layer-head{padding-top:2.2rem;padding-bottom:0}
+  #przestrzenie{padding-top:.8rem}
+  .branch-head{margin:1.35rem 0 .7rem}
   .nav{justify-content:center;text-align:center}
 }
 
 /* opowieść: rozdziały, motto, głosy, kronika */
 .motto{font-size:clamp(1.15rem,2.8vw,1.5rem);font-style:italic;color:var(--gold);
   border-left:3px solid var(--gold);padding:.4rem 0 .4rem 1.2rem;max-width:42rem;margin:0 0 2.2rem}
-.chapter{padding-top:4.5rem;padding-bottom:4.5rem}
+.chapter{padding-top:2.6rem;padding-bottom:2.6rem}
 .chapter-no{color:var(--turq);letter-spacing:.24em;text-transform:uppercase;font-size:.78rem;margin-bottom:.6rem}
 .voice{background:var(--card);border:1px solid rgba(227,192,120,.35);border-radius:var(--radius);
   padding:1.5rem;max-width:44rem}
@@ -128,30 +132,30 @@ footer{border-top:1px solid var(--line);padding:2.2rem 1.25rem;text-align:center
 .timeline span{color:var(--muted)}
 
 /* mapa przestrzeni: piramida gałęzi 00–05 */
-.pyramid-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;margin-bottom:2rem}
+.pyramid-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:.85rem;margin-bottom:1.2rem}
 .layer{border-radius:var(--radius);padding:1.3rem 1.5rem;border:1px solid var(--line);background:var(--card)}
 .layer strong{display:block;font-size:1.15rem;margin-bottom:.35rem}
 .layer span{color:var(--muted);font-size:.95rem}
 .layer-fenrir{border-color:rgba(227,192,120,.55);box-shadow:0 0 34px rgba(227,192,120,.14)}
 .layer-fenrir strong{color:var(--gold)}
 .layer-memory strong{color:var(--turq)}
-.branch-filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2.2rem}
+.branch-filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.1rem}
 .branch-btn{background:var(--card);color:var(--muted);border:1px solid var(--line);border-radius:999px;
   padding:.6rem 1.1rem;font:inherit;font-size:.93rem;font-weight:650;cursor:pointer;
   transition:color .25s ease,border-color .25s ease,background .25s ease,transform .25s ease}
 .branch-btn:hover{color:var(--text);border-color:rgba(98,199,208,.6);transform:translateY(-2px)}
 .branch-btn.active{color:#171106;background:linear-gradient(135deg,var(--gold),var(--gold2));border-color:transparent;
   box-shadow:0 8px 24px rgba(227,192,120,.3)}
-.branch-head{margin:2.4rem 0 1.1rem}
+.branch-head{margin:1.6rem 0 .8rem}
 .branch-head h3{font-size:1.35rem;color:var(--gold)}
 .branch-head p{color:var(--muted);max-width:44rem}
-.spaces{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:1.1rem}
-.space{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+.spaces{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:.85rem}
+.space{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.15rem;
   transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
 .space:hover{transform:translateY(-5px);border-color:rgba(98,199,208,.55);box-shadow:var(--shadow)}
-.space h4{font-size:1.08rem;margin-bottom:.5rem}
+.space h4{font-size:1.08rem;margin-bottom:.35rem;line-height:1.35}
 .space p{color:var(--muted);font-size:.95rem}
-.st{display:inline-block;margin-top:1rem;font-size:.78rem;font-weight:750;letter-spacing:.06em;
+.st{display:inline-block;margin-top:.7rem;font-size:.78rem;font-weight:750;letter-spacing:.06em;
   text-transform:uppercase;border-radius:999px;padding:.28rem .75rem;border:1px solid}
 .st-active{color:#7fe6c3;border-color:rgba(127,230,195,.55);background:rgba(127,230,195,.08)}
 .st-history{color:var(--turq);border-color:rgba(98,199,208,.55);background:rgba(98,199,208,.08)}
@@ -159,7 +163,7 @@ footer{border-top:1px solid var(--line);padding:2.2rem 1.25rem;text-align:center
 .hidden-branch{display:none!important}
 
 /* NeewSwek — flagowa gazeta strony */
-.flagship{padding-top:3.2rem;padding-bottom:1rem}
+.flagship{padding-top:2rem;padding-bottom:.6rem}
 .flagship-frame{position:relative;border-radius:26px;padding:2.6rem 2.2rem;overflow:hidden;
   background:linear-gradient(150deg,rgba(224,79,154,.14),rgba(13,20,38,.85) 45%,rgba(62,198,216,.12));
   border:1px solid rgba(224,79,154,.5);
@@ -186,7 +190,11 @@ footer{border-top:1px solid var(--line);padding:2.2rem 1.25rem;text-align:center
   background:rgba(227,192,120,.07)}
 .przewodnie span:nth-child(even){color:var(--turq);border-color:rgba(98,199,208,.55);
   background:rgba(98,199,208,.07)}
-.layer-head{padding-top:4.5rem;padding-bottom:.5rem}
+.layer-head{padding-top:2.8rem;padding-bottom:0}
+#ekosystem{padding-bottom:0}
+#przestrzenie{padding-top:1rem}
+#przestrzenie .section-lead{margin-bottom:1.1rem}
+.space p:last-child{margin-top:.55rem}
 .layer-no{color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:.82rem;
   font-weight:800;margin-bottom:.6rem}
 .layer-head h2{font-size:clamp(2rem,5vw,3rem)}

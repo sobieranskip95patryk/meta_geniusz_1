@@ -1,15 +1,18 @@
 // META-GENIUSZ™ — mikrointerakcje strony (bez śledzenia, bez ciasteczek, bez bibliotek).
 document.getElementById("rok").textContent = new Date().getFullYear();
 
-// Płynne odsłanianie sekcji i kart przy przewijaniu.
-const revealEls = document.querySelectorAll(".section, .card, .rule");
+// Płynne odsłanianie kart przy przewijaniu.
+// Uwaga: nie ukrywamy całych sekcji. Sekcja przestrzeni jest wyższa niż ekran
+// telefonu, więc próg procentowy widoczności mógł nigdy nie zostać osiągnięty
+// i opisy zostawały niewidoczne, zostawiając ogromną pustą przestrzeń.
+const revealEls = document.querySelectorAll(".card, .rule, .space, .branch-head, .layer");
 revealEls.forEach((el) => el.classList.add("reveal"));
 if ("IntersectionObserver" in window) {
   const io = new IntersectionObserver(
     (entries) => entries.forEach((e) => {
       if (e.isIntersecting) { e.target.classList.add("visible"); io.unobserve(e.target); }
     }),
-    { threshold: 0.12 }
+    { threshold: 0, rootMargin: "0px 0px -4% 0px" }
   );
   revealEls.forEach((el) => io.observe(el));
 } else {
