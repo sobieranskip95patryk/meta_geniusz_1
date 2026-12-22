@@ -1,36 +1,27 @@
-# META-GENIUSZ™ SPACE MIRROR 002
+# META-GENIUSZ™ SPACE MIRROR 003
 
-Standard odwzorowania przestrzeni na stronie publicznej.
-Jedno źródło danych, generowanie automatyczne, walidacja przed publikacją.
+Jedno źródło danych, automatyczne generowanie mapy i podstron, walidacja przed publikacją.
 
 ## Źródło danych
 
-- `dane/przestrzenie.json` — jedyne źródło danych mapy i podstron
-  (26 przestrzeni, stabilne id i kod, gałąź 00–05, rodzic, status, wersja,
-  data, akcent, przeznaczenie, opis karty, funkcje rzeczywiste, koncepcje,
-  powiązania, podstrona; gałęzie z opisem i etykietą filtra).
-- Fenrir: warstwa przekrojowa ewaluacji nad piramidą.
-- Prywatne wnętrze przestrzeni i pamięci systemu nie jest publikowane.
+- `dane/przestrzenie.json` — centralny rejestr 57 pozycji z zatwierdzonego eksportu Muse SPACE MIRROR 003 z 2026-12-22.
+- Statusy: 42 aktywne, 5 archiwalnych, 10 koncepcyjnych.
+- Gałęzie: 00 Centrum, 01 Generator Przychodu, 02 Laboratorium Technologii, 03 Rozwój i Inteligencja, 04 Życie i Czytanie, 05 Archiwum.
+- Fenrir pozostaje warstwą przekrojową ewaluacji.
+- `archiwum_mirror_002` zachowuje trzy pozycje wcześniejszego publicznego rejestru, których nie ma jako osobnych rekordów w aktualnym eksporcie Muse. Nie są liczone do bieżących 57.
 
-## Narzędzia (narzedzia/)
+## Narzędzia
 
-- `waliduj.py` — sprawdza unikalność ID i kodów, wymagane pola, relacje
-  rodzic–dziecko, gałęzie 00–05, statusy, linki podstron i powiązania.
-- `generuj.py` — najpierw waliduje; błędny rejestr blokuje generowanie
-  i nic nie zapisuje. Generuje mapę w `index.html` między znacznikami
-  SPACE-MIRROR oraz podstrony `przestrzenie/*.html` według wspólnego
-  szablonu. SWINGERS INTELLIGENCE™ zachowuje własną
-  `swingers-intelligence.html`.
-- `test_zgodnosci.py` — wygenerowana mapa i podstrony muszą odpowiadać
-  rejestrowi: liczba kart, ID, gałęzie, statusy, linki, treści.
+- `narzedzia/waliduj.py` sprawdza unikalność ID i kodów, wymagane pola, gałęzie, statusy, ścieżki podstron i powiązania.
+- `narzedzia/generuj.py` waliduje rejestr, generuje mapę w `index.html` oraz podstrony `przestrzenie/*.html`.
+- `narzedzia/test_zgodnosci.py` porównuje karty i podstrony z rejestrem.
 
-## Aktualizacja przestrzeni
+## Aktualizacja
 
-1. Zmień wpis w `dane/przestrzenie.json` (podbij wersję i datę).
-2. `python3 narzedzia/generuj.py`
-3. `python3 narzedzia/test_zgodnosci.py`
-4. Opublikuj zmiany. Nie edytuj ręcznie wygenerowanego HTML.
+1. Zaktualizuj `dane/przestrzenie.json` na podstawie zatwierdzonego eksportu Muse.
+2. Uruchom `python3 narzedzia/waliduj.py`.
+3. Uruchom `python3 narzedzia/generuj.py`.
+4. Uruchom `python3 narzedzia/test_zgodnosci.py`.
+5. Sprawdź stronę na telefonie i komputerze przed scaleniem.
 
-Podstrona oddziela funkcje rzeczywiste od koncepcji i nie deklaruje
-funkcji, których nie ma. Karty mapy linkują do odwzorowań;
-filtrowanie gałęzi bez zmian.
+Prywatne wnętrza przestrzeni nie są publikowane. Status koncepcyjny nie oznacza działającej funkcji.
