@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generator SPACE MIRROR 002.
+"""Generator SPACE MIRROR 003.
 
 Jedyne źródło danych: dane/przestrzenie.json.
 Generuje mapę przestrzeni w index.html (między znacznikami SPACE-MIRROR)
